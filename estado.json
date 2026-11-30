@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261130-1433-e617",
-  "sha256": "cb3320b1aca5c0162ef5d04f1c23b6749b37dfe0801c50eb5fc10a3c8c748de9",
-  "nota": "ventas: boton Cotizador en la cabina de vendedores",
-  "fecha": "2026-11-30T20:33:40.275Z",
+  "paquete": "p-261130-1438-2f4d",
+  "sha256": "d1bcbc1ba0e87bb0dab92ec8ff374e4f84a888d3abcba014dc9963fa477ea0d5",
+  "nota": "camaras: maquina detenida a los 45 s (ticket 16)",
+  "fecha": "2026-11-30T20:38:45.980Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
