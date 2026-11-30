@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1504-1050",
-  "sha256": "d30b3b4523d015a10c46243917f61c1d83ed7651a34bd5fcc7273a9bef22c011",
-  "nota": "seguridad: lectura bbseg-cotsha",
-  "fecha": "2026-11-30T21:04:42.626Z",
+  "paquete": "p-261130-1509-c284",
+  "sha256": "ca92d365c87ab2b58b7abcf0d15dd74f9dadd6e938d4c07c37bba576b1d90ad5",
+  "nota": "cotizador: las cotizaciones de vendedores las autoriza Mikey o Alex en Aprobaciones (ticket 4)",
+  "fecha": "2026-11-30T21:09:22.402Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 4,
+  "reinicio": true,
   "pausado": false
 }
