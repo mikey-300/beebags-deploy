@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1519-a5ef",
-  "sha256": "292a51a1365e2d54885c6db4c98b7ea2fa73837fe37e5980cd9a2f7d5a3b6107",
-  "nota": "camaras: mapa con el plano real de la planta (trazado sobre satelite) y las 76 camaras colocadas",
-  "fecha": "2026-11-30T21:19:06.149Z",
+  "paquete": "p-261130-1522-5977",
+  "sha256": "16fc5ca47d7a3aa047fda2d870b2ddfe0c989078c3565a367bd643877ef9817c",
+  "nota": "cotizador: al autorizar una cotizacion el panel ya no dice Vale (ticket 4)",
+  "fecha": "2026-11-30T21:22:45.107Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
