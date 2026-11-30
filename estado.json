@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261130-1444-4631",
-  "sha256": "80794bb5ee8330865da7c3be582f9f8fc678210f373298104840cc2aaeeb52ee",
-  "nota": "cotizador: entra con la sesion del portal sin pedir clave otra vez (vendedores)",
-  "fecha": "2026-11-30T20:44:16.662Z",
+  "paquete": "p-261130-1446-788c",
+  "sha256": "c9a9f72a1ab6eecc054db054634bbc628b6b173c007069f088ca9afe3fc5feb1",
+  "nota": "camaras: maquina detenida a los 45 s (ticket 16)",
+  "fecha": "2026-11-30T20:46:37.123Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
