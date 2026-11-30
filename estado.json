@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1726-c17c",
-  "sha256": "d684b6295df06a10ae5c5cfa844592e61aaa4538a27265a4e8d7289ad8104052",
-  "nota": "RH Direccion: pantalla + subir carta + tipos de falta LFT + caseta de vigilancia",
-  "fecha": "2026-11-30T23:26:03.376Z",
-  "autor": "alex_",
-  "archivos": 9,
-  "reinicio": true,
+  "paquete": "p-261130-1727-7558",
+  "sha256": "5837713b155e282f44fbcb62b3953a765b2e7c092b9e7d92282597172577caa1",
+  "nota": "seguridad: lectura bbseg-dcorsal0,bbseg-dcorsal1,bbseg-dcorsal2...",
+  "fecha": "2026-11-30T23:27:15.716Z",
+  "autor": "MIGUEL",
+  "archivos": 11,
+  "reinicio": false,
   "pausado": false
 }
