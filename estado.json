@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1522-5977",
-  "sha256": "16fc5ca47d7a3aa047fda2d870b2ddfe0c989078c3565a367bd643877ef9817c",
-  "nota": "cotizador: al autorizar una cotizacion el panel ya no dice Vale (ticket 4)",
-  "fecha": "2026-11-30T21:22:45.107Z",
+  "paquete": "p-261130-1528-aa99",
+  "sha256": "5525898b4de6d5ac4346991161c377282d69cd904fd0926b6fae2be0068d2a85",
+  "nota": "seguridad: lectura bbseg-cotlimp",
+  "fecha": "2026-11-30T21:28:31.885Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
