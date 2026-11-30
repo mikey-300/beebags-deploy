@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1050-466f",
-  "sha256": "77c401b6ec17c08808b72743019b76028487b1460b5aef1d36710cf78059375b",
-  "nota": "camaras: pagina de alertas por camara (camara.html) + entrada desde la Muralla",
-  "fecha": "2026-11-30T16:50:25.446Z",
+  "paquete": "p-261130-1109-ac7b",
+  "sha256": "90a35d37c77d6bdd8ac2d713e37f1f128e8eca95360e158a0740d21a70443108",
+  "nota": "seguridad: lectura bbseg-veracceso",
+  "fecha": "2026-11-30T17:09:37.768Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
