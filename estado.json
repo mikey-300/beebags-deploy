@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261130-1746-f104",
-  "sha256": "fd715e9fc26beb76b47259fdbb69bd050fc3a4a2d75b49a2729bc99f3ae35754",
-  "nota": "camaras: mapa con el plano pasado en limpio del dibujo a mano de Mikey (maquinas incluidas)",
-  "fecha": "2026-11-30T23:46:19.947Z",
+  "paquete": "p-261130-1748-865b",
+  "sha256": "bc2b09fd6347b4a2ee88934e6caae80f759cdee7d69d475cbf4166e53ea5353e",
+  "nota": "camaras: plano del dibujo de Mikey entero en pantalla y botones mas chicos",
+  "fecha": "2026-11-30T23:48:45.288Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
