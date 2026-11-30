@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261127-1627-280a",
-  "sha256": "5f116266767d2beeb3ae218c48e6113688591d3d107c073479335459a2af77ff",
-  "nota": "Cotizador: Costeo tela como 2a pestana (Alex 27 nov)",
-  "fecha": "2026-11-27T22:27:21.959Z",
-  "autor": "alex",
+  "paquete": "p-261130-1031-c594",
+  "sha256": "feb4fdc070ebc18e9f1faefa95da6872ea17333326c8a6467207ef12ba55ec58",
+  "nota": "seguridad: lectura bbseg-vercred",
+  "fecha": "2026-11-30T16:31:19.278Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
