@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1040-a4a7",
-  "sha256": "ec94607949529adb425b9db7f324769eff89eeabb4462b91628c07e8baee9568",
-  "nota": "camaras: secciones Patio de camiones y Administracion + nombres reales (Mikey 30 nov)",
-  "fecha": "2026-11-30T16:40:18.661Z",
+  "paquete": "p-261130-1050-466f",
+  "sha256": "77c401b6ec17c08808b72743019b76028487b1460b5aef1d36710cf78059375b",
+  "nota": "camaras: pagina de alertas por camara (camara.html) + entrada desde la Muralla",
+  "fecha": "2026-11-30T16:50:25.446Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": true,
+  "archivos": 2,
+  "reinicio": false,
   "pausado": false
 }
