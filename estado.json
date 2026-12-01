@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1845-902d",
-  "sha256": "d4e9769a1ea5677831d5616e4dbe20463abe6259950f6c3c0325646a53a4f876",
-  "nota": "whatsapp: a Alex le llegan los avisos igual que a Mikey (ticket 7)",
-  "fecha": "2026-12-01T00:45:23.941Z",
-  "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "paquete": "p-261130-1848-4644",
+  "sha256": "64bed72f97e1c6cdf8ba6439c3566d180b4328b7108352b6fc791ec6e2104958",
+  "nota": "seguridad: lectura bbseg-wadesc",
+  "fecha": "2026-12-01T00:48:07.271Z",
+  "autor": "alex_",
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
