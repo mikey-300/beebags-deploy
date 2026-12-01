@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261130-1928-c49a",
-  "sha256": "05177f6f10696ceacf09a4c4cb697f1d309cd4f90f3164683851a055106a5fb9",
-  "nota": "cotizaciones web: contestar al cliente por el inbox de WhatsApp y por correo desde ventas@",
-  "fecha": "2026-12-01T01:28:23.204Z",
+  "paquete": "p-261130-1929-79b1",
+  "sha256": "a3447afeb39c47240d50a8868c8e689cce2e3610126c03a5d9006ef35f89e062",
+  "nota": "seguridad: lectura bbseg-avwal2",
+  "fecha": "2026-12-01T01:29:22.502Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
