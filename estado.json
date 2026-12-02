@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-1158-96d2",
-  "sha256": "faf2dd4165300c7c95a2a31643d742d47c3c77755d82b925f7adaf839179ce59",
-  "nota": "camaras: mapa por estaciones (plano vectorial), estatica hasta la imagen buena, version ligera para celular (Mikey 2 dic)",
-  "fecha": "2026-12-02T17:58:34.739Z",
+  "paquete": "p-261202-1204-a90a",
+  "sha256": "68e2fcb494ad6cb7713e09ed8085796e25e1d24b21bf5bbea5f0e56a165b0a77",
+  "nota": "camaras: monitor del celular mas ligero (288 de alto)",
+  "fecha": "2026-12-02T18:04:54.818Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
