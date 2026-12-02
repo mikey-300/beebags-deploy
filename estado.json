@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-1107-f821",
-  "sha256": "6c6a62c3d15fae616473d959da426984be15f05fa414eed64ae6eb6234a115fc",
-  "nota": "cotizador › Lista bolsa + impresión: agregar modelos y cambiar medidas (✏️ medidas en cada modelo, ➕ Agregar modelo) (Mikey 2 dic)",
-  "fecha": "2026-12-02T17:07:54.026Z",
+  "paquete": "p-261202-1151-1bd0",
+  "sha256": "85c633849acc78abbf3675956b6f5bda978e40546a2af3f373fc72c9cf24c80e",
+  "nota": "cotizador › Lista bolsa + impresión: botón «Solo impresión (+$)» en la vista completa (Mikey 2 dic)",
+  "fecha": "2026-12-02T17:51:52.622Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
