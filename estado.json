@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261202-1151-1bd0",
-  "sha256": "85c633849acc78abbf3675956b6f5bda978e40546a2af3f373fc72c9cf24c80e",
-  "nota": "cotizador › Lista bolsa + impresión: botón «Solo impresión (+$)» en la vista completa (Mikey 2 dic)",
-  "fecha": "2026-12-02T17:51:52.622Z",
-  "autor": "alex",
+  "paquete": "p-261202-1158-96d2",
+  "sha256": "faf2dd4165300c7c95a2a31643d742d47c3c77755d82b925f7adaf839179ce59",
+  "nota": "camaras: mapa por estaciones (plano vectorial), estatica hasta la imagen buena, version ligera para celular (Mikey 2 dic)",
+  "fecha": "2026-12-02T17:58:34.739Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
