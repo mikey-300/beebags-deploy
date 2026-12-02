@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261202-1753-86ad",
-  "sha256": "060beb6f829388e7f08c717013ac99ef399bf5cb48dcaa2fd7784d453ab65b99",
-  "nota": "seguridad: lectura bbseg-pvsha",
-  "fecha": "2026-12-02T23:53:08.943Z",
+  "paquete": "p-261202-1755-2b2a",
+  "sha256": "d9d9713bcbe728d136d851d0524c4362343e03d1075157184c12da48f352b5ea",
+  "nota": "planta en vivo por internet: la PC de camaras empuja su resumen a /api/inteligencia/frigate/planta-vivo y el cerebro lo pinta en /planta-vivo.html",
+  "fecha": "2026-12-02T23:55:18.447Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
