@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261201-1341-ee39",
-  "sha256": "96c0ca043b64886e66d0f4283b814c56dee0162db3bc6902be05a14c9d0bd511",
-  "nota": "cotizador: los pigmentos ya se dan de alta y de baja en el Catálogo (Mikey 1 dic, lista Colorbatch ULTRAX)",
-  "fecha": "2026-12-01T19:41:56.045Z",
+  "paquete": "p-261202-1005-6391",
+  "sha256": "f051fb8db91fe87c59b672d81c865d32f501102c1a31edc7c9d829ed027df0bd",
+  "nota": "cotizador › Lista bolsa + impresión: gramajes por modelo (botones en la celda de cada modelo) y botones de arriba con los gramajes en uso (Mikey 2 dic)",
+  "fecha": "2026-12-02T16:05:21.899Z",
   "autor": "alex",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
