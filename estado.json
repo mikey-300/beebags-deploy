@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-1005-6391",
-  "sha256": "f051fb8db91fe87c59b672d81c865d32f501102c1a31edc7c9d829ed027df0bd",
-  "nota": "cotizador › Lista bolsa + impresión: gramajes por modelo (botones en la celda de cada modelo) y botones de arriba con los gramajes en uso (Mikey 2 dic)",
-  "fecha": "2026-12-02T16:05:21.899Z",
+  "paquete": "p-261202-1107-f821",
+  "sha256": "6c6a62c3d15fae616473d959da426984be15f05fa414eed64ae6eb6234a115fc",
+  "nota": "cotizador › Lista bolsa + impresión: agregar modelos y cambiar medidas (✏️ medidas en cada modelo, ➕ Agregar modelo) (Mikey 2 dic)",
+  "fecha": "2026-12-02T17:07:54.026Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
