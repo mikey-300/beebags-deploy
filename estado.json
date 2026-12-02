@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261202-1233-a818",
-  "sha256": "f07b08bebd3489d8611818e8d290104e1a6dd120a6fd30e65da447700f5fc9a1",
-  "nota": "RH asistencia (Gaby 2 dic): un solo Guardar en la ventanita del dia, cargar incidencias con horas desde la fila de colores, la lista no se regresa al guardar",
-  "fecha": "2026-12-02T18:33:12.045Z",
-  "autor": "MIGUEL",
-  "archivos": 2,
+  "paquete": "p-261202-1235-31d8",
+  "sha256": "20ce8f5edf9b28b4bdaf63e5351c78e289f356bb87d59b2f5aef8023eabacea9",
+  "nota": "cotizador › Lista bolsa + impresión: línea gruesa y oscura entre modelos (Mikey 2 dic)",
+  "fecha": "2026-12-02T18:35:16.604Z",
+  "autor": "alex",
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
