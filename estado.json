@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261202-1235-31d8",
-  "sha256": "20ce8f5edf9b28b4bdaf63e5351c78e289f356bb87d59b2f5aef8023eabacea9",
-  "nota": "cotizador › Lista bolsa + impresión: línea gruesa y oscura entre modelos (Mikey 2 dic)",
-  "fecha": "2026-12-02T18:35:16.604Z",
-  "autor": "alex",
+  "paquete": "p-261202-1610-08d9",
+  "sha256": "e24c58c1207ddf327944649792d89e1647434283b02e1ba6bfd4d9c05d2a04f5",
+  "nota": "seguridad: lectura bbseg-anyd",
+  "fecha": "2026-12-02T22:10:16.435Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
