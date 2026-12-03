@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-0909-accb",
-  "sha256": "49e83d3c418dd1e09be1507553251b9febdd81db8400f7336b4ca8cb8dc3bf3d",
-  "nota": "cotizador › Costeo por color: misma cuenta que el costeo (empaque, desperdicio de rollo, utilidad por grupo/color, comisión, precio venta, flete, entregado, vs mercado) (Mikey 3 dic)",
-  "fecha": "2026-12-03T15:09:37.408Z",
+  "paquete": "p-261203-0911-3861",
+  "sha256": "a7fce5f017e3cfb3ab0d8ebe882b22dcddbd7a264f2d27402cffa6689f15ec8d",
+  "nota": "cotizador › Costeo por color: desglose completo por color (tocar el nombre o «Desglosar todos») + cuenta igual al costeo (empaque, desperdicio rollo, utilidad, comisión, flete, mercado) (Mikey 3 dic)",
+  "fecha": "2026-12-03T15:11:17.438Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
