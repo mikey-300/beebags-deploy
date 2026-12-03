@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-0937-bc19",
-  "sha256": "44e6d516aa853d603d2d7c51664c99a5b5b251e52425bf410dadbe006c00a3e5",
-  "nota": "cotizador › Costeo por color: panel grande con el promedio de precios por grupo (Blanco/Negro, Medio, Intenso) a la derecha de la tabla (Mikey 3 dic)",
-  "fecha": "2026-12-03T15:37:01.417Z",
+  "paquete": "p-261203-1048-b5cb",
+  "sha256": "f041347c68e735a6c87cab6f6f39650b9e204e8336e599887f7a715e0e0786cc",
+  "nota": "Spunbond: el historico por turno ya no se corta en julio (noviembre trae 29 ajustes para cuadrar con el Excel UNIFICADO, 241,653 kg); llave de cache rollos-v4 para releer meses cerrados (Mikey 3 dic)",
+  "fecha": "2026-12-03T16:48:50.499Z",
   "autor": "alex",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
