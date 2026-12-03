@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-0836-1310",
-  "sha256": "63996a7a7f62e3b55bc4526b0cdb6dbab71497ed6b70662aa215e893204d3d48",
-  "nota": "cotizador: % de aplicación por pigmento en el Catálogo (Mikey 3 dic, lista Colorbatch)",
-  "fecha": "2026-12-03T14:36:51.017Z",
+  "paquete": "p-261203-0850-e8df",
+  "sha256": "fccec6a1783baf0d610afab3735d065f2907061f4844a0767c38f4a528b91890",
+  "nota": "cotizador › Costeo tela: apartado «Costeo de todas las telas por color» (5% carbonato, % de pigmento, PP la diferencia) (Mikey 3 dic)",
+  "fecha": "2026-12-03T14:50:31.876Z",
   "autor": "alex",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
