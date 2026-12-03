@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261203-1310-b060",
-  "sha256": "363bf6c86273704b39d524c38a6041a545ac33e158f44dadd7b1967c61edf5c5",
-  "nota": "planta 3D: cada camara muestra la ultima vez que vio gente (cuantas y a que hora), Mikey ticket 30",
-  "fecha": "2026-12-03T19:10:15.855Z",
-  "autor": "alex_",
+  "paquete": "p-261203-1311-4b6c",
+  "sha256": "5348964e6aecc9d1f9b745a13a569868fd2aad28db6a3a7b9641218ee1491a9e",
+  "nota": "cotizador › Costeo tela: «Costeo de todas las telas por color» se mueve debajo de 4 · Resumen y cierre mes a mes (Mikey 3 dic)",
+  "fecha": "2026-12-03T19:11:06.117Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
