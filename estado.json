@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1407-d636",
-  "sha256": "47d76017f43f430ce38d4c3742338933f72b59c92369dd66c5601a81e58a1fd8",
-  "nota": "cotizador › Lista de precios tela: el precio maestro (blanco/negro) jala solo el promedio B/N del Costeo por color y se puede escribir a mano (↻ para volver a jalar) (Mikey 3 dic)",
-  "fecha": "2026-12-03T20:07:27.837Z",
+  "paquete": "p-261203-1423-8ea1",
+  "sha256": "92483000181b8970254a0cea304929c6472f188f5976e0d5aa9616712108621d",
+  "nota": "cotizador › Lista de precios tela (imagen): filas «Non Woven Color medio» y «Non Woven Color intenso» con sus colores en chico, tomados del Costeo por color (Mikey 3 dic)",
+  "fecha": "2026-12-03T20:23:18.502Z",
   "autor": "alex",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
