@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-1801-73c1",
-  "sha256": "63ddc67c09b7eb25d56f700d86019b41eb0c032fbebcf78e0337169398881bd9",
-  "nota": "seguridad: lectura bbseg-dondecerebro",
-  "fecha": "2026-12-03T00:01:41.995Z",
+  "paquete": "p-261202-1803-22a8",
+  "sha256": "a992180812f7cbbd3c297cf62bb1e87106bb52e637fd657d4f297b62fa0441d1",
+  "nota": "seguridad: lectura bbseg-cerebro2planta",
+  "fecha": "2026-12-03T00:03:16.750Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
