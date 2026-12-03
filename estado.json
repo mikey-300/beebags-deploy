@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1347-927b",
-  "sha256": "393ef7e50703d4811298712c805e504c7c14a1f94e65447df4e79474f84bcb0c",
-  "nota": "RH Faltas: lideres del organigrama que no estan en el padron (Gonzalez Torres, Martinez Casiano, Barrios Jara, Nieves Sanchez, Nieves Nieves) + VACANTE en la lista de lider (junta Consuelo-Gaby 3 dic)",
-  "fecha": "2026-12-03T19:47:36.396Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261203-1349-8284",
+  "sha256": "d4a10f5554acce9ab7527704d39c402238f6f63fa13ef1c1f101848cc0f935d2",
+  "nota": "cotizador › Costeo por color: cuadrito «con carbonato» en los bloques Medio e Intenso (Mikey 3 dic)",
+  "fecha": "2026-12-03T19:49:22.038Z",
+  "autor": "alex",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
