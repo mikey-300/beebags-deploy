@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261202-1919-b193",
-  "sha256": "cd884c9d78a9dc3a50ba859b171cbd4cd4415d3a9a9928a7f76e4ef91711ec9b",
-  "nota": "RH: turno por semana (rola) - columna Turno en Asistencia, extras y nomina usan el turno de esa semana (Gaby 2 dic)",
-  "fecha": "2026-12-03T01:19:05.911Z",
+  "paquete": "p-261202-1931-c875",
+  "sha256": "f474d30d323d726ed0c6cc1adb36e53fa87b917eb86b2ed37271b1a502fda8de",
+  "nota": "seguridad: lectura bbseg-gabytel",
+  "fecha": "2026-12-03T01:31:31.427Z",
   "autor": "MIGUEL",
-  "archivos": 4,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
