@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-0934-ffdc",
-  "sha256": "b61668e9af687e5360e174711559622d74ec1c671556b4fbc1eb715e2e458577",
-  "nota": "cotizador › Costeo por color: agrupado Blanco/Negro · Medio · Intenso con mercado y utilidad editables por grupo (Parámetros) y mercado por color (Mikey 3 dic)",
-  "fecha": "2026-12-03T15:34:47.820Z",
+  "paquete": "p-261203-0937-bc19",
+  "sha256": "44e6d516aa853d603d2d7c51664c99a5b5b251e52425bf410dadbe006c00a3e5",
+  "nota": "cotizador › Costeo por color: panel grande con el promedio de precios por grupo (Blanco/Negro, Medio, Intenso) a la derecha de la tabla (Mikey 3 dic)",
+  "fecha": "2026-12-03T15:37:01.417Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
