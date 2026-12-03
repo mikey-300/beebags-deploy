@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1519-b709",
-  "sha256": "37628b66e20398e740b6fa333ae0e4f8f12844313018fe84df7d5129f5a84799",
-  "nota": "RH padron (junta Consuelo 3 dic): corregir puesto en bloque con bitacora, cargar fechas de alta IMSS pegando NOI y fecha, alta IMSS cruzada, ingresos por anio",
-  "fecha": "2026-12-03T21:19:46.442Z",
+  "paquete": "p-261203-1521-40ee",
+  "sha256": "0d1786115ceb3440d59fb7246dbc70172df81bd2f771fc894338b5e0f82a23ca",
+  "nota": "seguridad: lectura bbseg-rev723",
+  "fecha": "2026-12-03T21:21:55.410Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
