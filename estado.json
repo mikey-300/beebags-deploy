@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261203-1257-ea3e",
-  "sha256": "29937b2cf93c3b5fbc6365af17f2314963223100b3e01ae22c84a22224e834de",
-  "nota": "cotizador › Costeo por color: precio de mercado Blanco/negro arrastra Medios (+3) e Intensos (+9) (Mikey 3 dic)",
-  "fecha": "2026-12-03T18:57:12.050Z",
-  "autor": "alex",
+  "paquete": "p-261203-1310-b060",
+  "sha256": "363bf6c86273704b39d524c38a6041a545ac33e158f44dadd7b1967c61edf5c5",
+  "nota": "planta 3D: cada camara muestra la ultima vez que vio gente (cuantas y a que hora), Mikey ticket 30",
+  "fecha": "2026-12-03T19:10:15.855Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
