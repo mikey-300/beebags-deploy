@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1351-9b29",
-  "sha256": "e8d6723accc7450ce9667f7400f4c6c2c16dfbfb318ea65aa1bd050fa9e7403b",
-  "nota": "seguridad: lectura bbseg-drotacion0,bbseg-drotacion1,bbseg-drotacion2...",
-  "fecha": "2026-12-03T19:51:58.437Z",
+  "paquete": "p-261203-1359-83ca",
+  "sha256": "780429386228e1d49ab8fedb167085d5667fcf35507e6f3bd630a8000a249c3e",
+  "nota": "RH Rotacion (analisis de Consuelo 3 dic): reglas que obligan, razon del cambio y bitacora, borrar con motivo, hoja de salida, reingreso, plazo para demandar, lista por corregir y rotacion real mes a mes",
+  "fecha": "2026-12-03T19:59:44.692Z",
   "autor": "MIGUEL",
-  "archivos": 4,
-  "reinicio": false,
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
