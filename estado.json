@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-1547-4153",
-  "sha256": "6215f1771fa83aeb2cd438fa25ac232d1ce9ab6c688159182c1718b1eaa83e8e",
-  "nota": "seguridad: lectura bbseg-sekanoi",
-  "fecha": "2026-12-03T21:47:32.801Z",
+  "paquete": "p-261203-1552-0d27",
+  "sha256": "31f4c68c318d6286aef6a19f2918385fca6ce8166174713d0df5ed30cb2ca169",
+  "nota": "planta 3D tarjeta del inicio (?mini=1): recorrido de cerca por areas en vez de girar lejos; mas ligera (sin sombras, pixel 1, ~24 cuadros/s, nada con la pestana escondida) - Mikey 3 dic",
+  "fecha": "2026-12-03T21:52:52.419Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
