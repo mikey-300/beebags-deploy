@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1359-83ca",
-  "sha256": "780429386228e1d49ab8fedb167085d5667fcf35507e6f3bd630a8000a249c3e",
-  "nota": "RH Rotacion (analisis de Consuelo 3 dic): reglas que obligan, razon del cambio y bitacora, borrar con motivo, hoja de salida, reingreso, plazo para demandar, lista por corregir y rotacion real mes a mes",
-  "fecha": "2026-12-03T19:59:44.692Z",
+  "paquete": "p-261203-1404-fde6",
+  "sha256": "4428b8b6ac598f96100fd59930d7b7dab87724dd95c628c5bfea2446443f0b28",
+  "nota": "RH Personal: revision del padron (junta Consuelo 3 dic): activos vs plantilla de Consuelo, filtro por area y puesto segun contrato, desglose area x puesto, NOI/checador repetidos, puestos fuera de catalogo",
+  "fecha": "2026-12-03T20:04:35.193Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 2,
+  "reinicio": false,
   "pausado": false
 }
