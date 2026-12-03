@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1349-8284",
-  "sha256": "d4a10f5554acce9ab7527704d39c402238f6f63fa13ef1c1f101848cc0f935d2",
-  "nota": "cotizador › Costeo por color: cuadrito «con carbonato» en los bloques Medio e Intenso (Mikey 3 dic)",
-  "fecha": "2026-12-03T19:49:22.038Z",
-  "autor": "alex",
-  "archivos": 1,
+  "paquete": "p-261203-1351-9b29",
+  "sha256": "e8d6723accc7450ce9667f7400f4c6c2c16dfbfb318ea65aa1bd050fa9e7403b",
+  "nota": "seguridad: lectura bbseg-drotacion0,bbseg-drotacion1,bbseg-drotacion2...",
+  "fecha": "2026-12-03T19:51:58.437Z",
+  "autor": "MIGUEL",
+  "archivos": 4,
   "reinicio": false,
   "pausado": false
 }
