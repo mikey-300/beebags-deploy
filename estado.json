@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-1908-3507",
-  "sha256": "bb2fff25530491062e18981ba64dfd1d2a90015a9eccdb63904203b579eea2a3",
-  "nota": "planta en vivo: modo vista previa (?mini=1) para el inicio del cerebro",
-  "fecha": "2026-12-03T01:08:06.231Z",
+  "paquete": "p-261202-1909-f234",
+  "sha256": "5ef1e1b66bac1420fc0df05ff02f26ced3a9bfa9fa66521e69cfd9bf33817488",
+  "nota": "seguridad: lectura bbseg-vistaplanta",
+  "fecha": "2026-12-03T01:09:17.777Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
