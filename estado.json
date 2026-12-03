@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261202-2354-afef",
-  "sha256": "bb688efb830ec4ba8c7618c69279569f13b9a14b57788f8e81bf247cdd124ded",
-  "nota": "planta 3D: picar cerca de un punto abre la camara (24 px), Mikey 3 dic",
-  "fecha": "2026-12-03T05:54:40.173Z",
-  "autor": "alex_",
-  "archivos": 1,
-  "reinicio": false,
+  "paquete": "p-261203-0836-1310",
+  "sha256": "63996a7a7f62e3b55bc4526b0cdb6dbab71497ed6b70662aa215e893204d3d48",
+  "nota": "cotizador: % de aplicación por pigmento en el Catálogo (Mikey 3 dic, lista Colorbatch)",
+  "fecha": "2026-12-03T14:36:51.017Z",
+  "autor": "alex",
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
