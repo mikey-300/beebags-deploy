@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-0900-c490",
-  "sha256": "9711324044b73a197f450d0efb6139d5d3747e1a55763e64b8cad1574ef1526e",
-  "nota": "cotizador › Costeo tela por color: tabla compacta a la izquierda, orden por precio, columnas PP $, carbonato $ y tipo de cambio (Mikey 3 dic)",
-  "fecha": "2026-12-03T15:00:40.560Z",
+  "paquete": "p-261203-0909-accb",
+  "sha256": "49e83d3c418dd1e09be1507553251b9febdd81db8400f7336b4ca8cb8dc3bf3d",
+  "nota": "cotizador › Costeo por color: misma cuenta que el costeo (empaque, desperdicio de rollo, utilidad por grupo/color, comisión, precio venta, flete, entregado, vs mercado) (Mikey 3 dic)",
+  "fecha": "2026-12-03T15:09:37.408Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
