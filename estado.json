@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1456-ada9",
-  "sha256": "86518839db7c5eedc45d447d5f68ba8c9899b2676d545a540af923903424440e",
-  "nota": "cotizador › Lista de precios tela: Textos de la imagen ya traen escritos el título y los colores para editarlos, con botón Guardar (Mikey 3 dic)",
-  "fecha": "2026-12-03T20:56:01.996Z",
-  "autor": "alex",
-  "archivos": 1,
+  "paquete": "p-261203-1515-4fd4",
+  "sha256": "67a566fca398037198d319b5cd9e26b4e15491cd07cd1ae9256417ed3d9b8aac",
+  "nota": "seguridad: lectura bbseg-dv20,bbseg-dv21,bbseg-dv22...",
+  "fecha": "2026-12-03T21:15:32.250Z",
+  "autor": "MIGUEL",
+  "archivos": 8,
   "reinicio": false,
   "pausado": false
 }
