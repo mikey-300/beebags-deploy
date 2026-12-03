@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-0856-bb00",
-  "sha256": "ba8dfc3680b654d4750e5286f9df5ad3f93296e834c434d6fe480348bbe792fc",
-  "nota": "cotizador › Costeo tela por color: columnas editables (precio y % de pigmento al Catálogo, PP/carbonato/TC/desperdicio/MO/gastos a Parámetros, carbonato por color) (Mikey 3 dic)",
-  "fecha": "2026-12-03T14:56:14.625Z",
+  "paquete": "p-261203-0900-c490",
+  "sha256": "9711324044b73a197f450d0efb6139d5d3747e1a55763e64b8cad1574ef1526e",
+  "nota": "cotizador › Costeo tela por color: tabla compacta a la izquierda, orden por precio, columnas PP $, carbonato $ y tipo de cambio (Mikey 3 dic)",
+  "fecha": "2026-12-03T15:00:40.560Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
