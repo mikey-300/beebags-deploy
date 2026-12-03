@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261202-1931-c875",
-  "sha256": "f474d30d323d726ed0c6cc1adb36e53fa87b917eb86b2ed37271b1a502fda8de",
-  "nota": "seguridad: lectura bbseg-gabytel",
-  "fecha": "2026-12-03T01:31:31.427Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261202-2334-3b3e",
+  "sha256": "45ae97812a2e04ac0d49e779dcf8019c9d03cd9761d63f962600634bc229caea",
+  "nota": "seguridad: lectura bbseg-salud",
+  "fecha": "2026-12-03T05:34:33.248Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
