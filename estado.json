@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261202-2334-3b3e",
-  "sha256": "45ae97812a2e04ac0d49e779dcf8019c9d03cd9761d63f962600634bc229caea",
-  "nota": "seguridad: lectura bbseg-salud",
-  "fecha": "2026-12-03T05:34:33.248Z",
+  "paquete": "p-261202-2354-afef",
+  "sha256": "bb688efb830ec4ba8c7618c69279569f13b9a14b57788f8e81bf247cdd124ded",
+  "nota": "planta 3D: picar cerca de un punto abre la camara (24 px), Mikey 3 dic",
+  "fecha": "2026-12-03T05:54:40.173Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
