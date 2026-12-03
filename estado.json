@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1625-a70e",
-  "sha256": "178b09799ef0b2e2a507189a4e7e664b273ef547a3eff5c4ad19e4c5695bd01e",
-  "nota": "RH Faltas: recuadro de pendientes con el diseno nuevo (tarjetas, etiquetas que filtran, Corregir, Ver el reloj) y padron: 1 dia en singular - Mikey 3 dic",
-  "fecha": "2026-12-03T22:25:56.621Z",
+  "paquete": "p-261203-1629-d5de",
+  "sha256": "155027e814099440cb05d43b8d2e1185b840ae4113db63155dc304aa704818f4",
+  "nota": "seguridad: lectura bbseg-sekax5",
+  "fecha": "2026-12-03T22:29:46.801Z",
   "autor": "MIGUEL",
-  "archivos": 3,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
