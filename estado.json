@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1404-fde6",
-  "sha256": "4428b8b6ac598f96100fd59930d7b7dab87724dd95c628c5bfea2446443f0b28",
-  "nota": "RH Personal: revision del padron (junta Consuelo 3 dic): activos vs plantilla de Consuelo, filtro por area y puesto segun contrato, desglose area x puesto, NOI/checador repetidos, puestos fuera de catalogo",
-  "fecha": "2026-12-03T20:04:35.193Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261203-1407-d636",
+  "sha256": "47d76017f43f430ce38d4c3742338933f72b59c92369dd66c5601a81e58a1fd8",
+  "nota": "cotizador › Lista de precios tela: el precio maestro (blanco/negro) jala solo el promedio B/N del Costeo por color y se puede escribir a mano (↻ para volver a jalar) (Mikey 3 dic)",
+  "fecha": "2026-12-03T20:07:27.837Z",
+  "autor": "alex",
   "archivos": 2,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
