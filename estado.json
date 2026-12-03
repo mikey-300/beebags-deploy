@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261203-1224-5e6b",
-  "sha256": "eb4d6bf3c32d710d95805e5e7654e30d6d641bda3741f4a9880f15f0ffd9f98c",
-  "nota": "cotizador › Costeo por color: precio de mercado — el 1er recuadro de cada bloque se copia hacia abajo (Parámetros p_mkt_*), los de abajo siguen editables como precio propio (Mikey 3 dic)",
-  "fecha": "2026-12-03T18:24:57.355Z",
-  "autor": "alex",
+  "paquete": "p-261203-1244-649b",
+  "sha256": "e2d63adbc01b0ff28c9f68d3e7cfffa934853d8d3fe439c18c724a9c8425bf29",
+  "nota": "planta 3D: picar la imagen de una camara o Ver en grande la abre a pantalla completa con video en vivo (Mikey 3 dic)",
+  "fecha": "2026-12-03T18:44:15.602Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
