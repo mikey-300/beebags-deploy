@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1211-9f76",
-  "sha256": "7d71ae3f218ebb1b97367a341c72aad9ea3265dd196cbd3701f5bb091eef0270",
-  "nota": "cotizador › Costeo por color: selector de grupo por color (Auto / Blanco-negro / Medio / Intenso), se guarda en Catálogo como grupoCosteo (Mikey 3 dic)",
-  "fecha": "2026-12-03T18:11:58.146Z",
-  "autor": "alex",
-  "archivos": 2,
-  "reinicio": true,
+  "paquete": "p-261203-1212-f1cc",
+  "sha256": "60b599e0b220788be7349a08f7c102112e66207406bdca793612817c2c8361d9",
+  "nota": "seguridad: lectura bbseg-redsrv",
+  "fecha": "2026-12-03T18:12:41.901Z",
+  "autor": "MIGUEL",
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
