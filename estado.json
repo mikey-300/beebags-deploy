@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261203-1216-ead8",
-  "sha256": "a28b07b91c44df5769408b19d6a840366b848a0b78bd2a60c5f453cf0c1625d1",
-  "nota": "seguridad: lectura bbseg-redsrv2",
-  "fecha": "2026-12-03T18:16:06.892Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261203-1224-5e6b",
+  "sha256": "eb4d6bf3c32d710d95805e5e7654e30d6d641bda3741f4a9880f15f0ffd9f98c",
+  "nota": "cotizador › Costeo por color: precio de mercado — el 1er recuadro de cada bloque se copia hacia abajo (Parámetros p_mkt_*), los de abajo siguen editables como precio propio (Mikey 3 dic)",
+  "fecha": "2026-12-03T18:24:57.355Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
