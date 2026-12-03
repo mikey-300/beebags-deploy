@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-1537-4c57",
-  "sha256": "2fafc144fb7bc56b637cbd738d1f8bb590ebf7c329cf4cf126f9b803b579e1ff",
-  "nota": "seguridad: lectura bbseg-seka2",
-  "fecha": "2026-12-03T21:37:27.016Z",
+  "paquete": "p-261203-1537-d7cb",
+  "sha256": "2f5877275c361130c26f495b0335b1b50ba79b4b6eed809ce19f26713a083728",
+  "nota": "Facturas: una salida para varios clientes (S1648 Tequila + Proximo Natal, Sara 3 dic): la salida aparece para la factura de cualquiera de sus clientes, se deja palomear y el cuadre compara solo la parte de ese cliente; otro cliente sigue bloqueado",
+  "fecha": "2026-12-03T21:37:28.401Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
