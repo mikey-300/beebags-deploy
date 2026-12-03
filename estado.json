@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261202-1903-9c83",
-  "sha256": "704b17d03b22a005f2a2563ffc7543116194ba2c39e39acc3390e383280b1145",
-  "nota": "RH Asistencia: selector Area junto a la tabla para cargar incidencias por departamento (Gaby 2 dic)",
-  "fecha": "2026-12-03T01:03:23.189Z",
+  "paquete": "p-261202-1908-3507",
+  "sha256": "bb2fff25530491062e18981ba64dfd1d2a90015a9eccdb63904203b579eea2a3",
+  "nota": "planta en vivo: modo vista previa (?mini=1) para el inicio del cerebro",
+  "fecha": "2026-12-03T01:08:06.231Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
