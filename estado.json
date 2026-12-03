@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-1341-c89d",
-  "sha256": "959f60112066efcb02675b64d7623a295ecbfdee9ad02f77eedc5f1cee145c44",
-  "nota": "cotizador › Costeo tela: costeo por color entre las tarjetas 1-2-3 y el 4 · Resumen (Mikey 3 dic)",
-  "fecha": "2026-12-03T19:41:16.796Z",
+  "paquete": "p-261203-1345-9043",
+  "sha256": "d0f4405c8269e971677d8358eb9fc556af041ffce2fc17ab2fe3ef8db5a7e112",
+  "nota": "cotizador › Costeo tela: se quita la 4.1 «Hoy · lo que sale de los bloques 1, 2 y 3» (Mikey 3 dic)",
+  "fecha": "2026-12-03T19:45:16.637Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
