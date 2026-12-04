@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1803-c8e4",
-  "sha256": "94ce9342c1d21ee6543451aca63e30b02d945f94d196b2e2d5e832af44c09235",
-  "nota": "SEKA OS v4: planta 2D sin aplastar y 3D solo nave de papel",
-  "fecha": "2026-12-04T00:03:55.270Z",
+  "paquete": "p-261203-1805-aa8a",
+  "sha256": "97888f5410e5055878b854373433a51d5d38e3b024889500c393c5dbd09fce9d",
+  "nota": "seguridad: lectura bbseg-ddatos0,bbseg-ddatos1,bbseg-ddatos2...",
+  "fecha": "2026-12-04T00:05:56.032Z",
   "autor": "MIGUEL",
-  "archivos": 9,
+  "archivos": 4,
   "reinicio": false,
   "pausado": false
 }
