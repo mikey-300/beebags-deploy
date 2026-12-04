@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1805-aa8a",
-  "sha256": "97888f5410e5055878b854373433a51d5d38e3b024889500c393c5dbd09fce9d",
-  "nota": "seguridad: lectura bbseg-ddatos0,bbseg-ddatos1,bbseg-ddatos2...",
-  "fecha": "2026-12-04T00:05:56.032Z",
+  "paquete": "p-261203-1807-ea74",
+  "sha256": "796fb670f7f9f194b1dc8577a9fcfdc81819cd12942fd4320de9d6d54dcc219e",
+  "nota": "SEDEMA: remisiones SOM 360 consultadas al 3 dic (octubre y noviembre completos)",
+  "fecha": "2026-12-04T00:07:31.976Z",
   "autor": "MIGUEL",
-  "archivos": 4,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
