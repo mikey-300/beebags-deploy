@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1909-6225",
-  "sha256": "09efcbb5832ad337b7e6054cf7fde7a3f71a7290a61ad31d7e2d8e62354c825b",
-  "nota": "Miguel Esteban: aviso en pantalla (Spunbond y Almacen) de como quedo cada pedido confirmado/corregido; GET /api/pedidos2d/me-avisos",
-  "fecha": "2026-12-04T01:09:19.088Z",
+  "paquete": "p-261203-1911-243b",
+  "sha256": "01ef61369c5455ae07f2481a801d1a3ca32e8a46c5ca2c2e55024021afa48fbb",
+  "nota": "seguridad: lectura bbseg-meavpan",
+  "fecha": "2026-12-04T01:11:37.357Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
