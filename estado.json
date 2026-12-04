@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-1926-24d0",
-  "sha256": "cc055cc1614599a67113a32ea3ed19c69551a151697a6a8ec898ecd22ab8ec2c",
-  "nota": "seguridad: lectura bbseg-mebsha",
-  "fecha": "2026-12-04T01:26:05.290Z",
+  "paquete": "p-261203-1927-10ad",
+  "sha256": "b3042836bc8614e0f0998ba5b64612cd3bbc58bb9dce8a04d8a13b719eefac10",
+  "nota": "bot Miguel Esteban: no lee medidas como color, entiende varios anchos por oracion, ignora resumenes con MEP-n, y en su grupo el modelo ya no crea pedidos",
+  "fecha": "2026-12-04T01:27:18.098Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
