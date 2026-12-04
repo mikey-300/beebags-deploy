@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-2303-a56b",
-  "sha256": "eac1d314c557ac709425293688022ae55a54543a6dad6c29771eb4efefe16f30",
-  "nota": "seguridad: lectura bbseg-meleer4",
-  "fecha": "2026-12-04T05:03:27.561Z",
+  "paquete": "p-261203-2305-4c9d",
+  "sha256": "ac73ce3048ae567ae04900f82ab12341630c296f4bbd7fb8c93f352545a082f5",
+  "nota": "camaras: alertas de la guardia tambien a Alex (papa de Mikey)",
+  "fecha": "2026-12-04T05:05:26.234Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
