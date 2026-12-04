@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261203-2322-4f34",
-  "sha256": "834acee95349221edcded8ac2ef989951c99c16f2659a905a7da6823b99b147d",
-  "nota": "planta 3D: racks del almacen con lo registrado en vivo + tira Gente vista ahora",
-  "fecha": "2026-12-04T05:22:09.940Z",
+  "paquete": "p-261204-0042-8b24",
+  "sha256": "812bdc3001410d512073489cd0ba78a1bae13df5f755021282e10de2b678f808",
+  "nota": "planta 3D: en los racks cada producto con su forma y su color real (rollos, tinta, materia prima, bolsas)",
+  "fecha": "2026-12-04T06:42:27.182Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
