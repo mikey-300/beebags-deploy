@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-2146-f88e",
-  "sha256": "fa861fce1bf93298fe39702352101d42458f2575370c2bc5b571b486444802e2",
-  "nota": "RH web: rol de turnos por grupos en Asistencia (grupo y turno junto al nombre) y Puesto real contra contrato en Personal - rh-rol.js - Mikey 4 dic",
-  "fecha": "2026-12-04T03:46:11.267Z",
+  "paquete": "p-261203-2225-de55",
+  "sha256": "d69a92c03a6b6655aaa24563a5520ea0063bb6087da92dbe872875e1749d02c4",
+  "nota": "seguridad: lectura bbseg-dfe0,bbseg-dfe1,bbseg-dfe2...",
+  "fecha": "2026-12-04T04:25:33.182Z",
   "autor": "alex_",
-  "archivos": 2,
+  "archivos": 17,
   "reinicio": false,
   "pausado": false
 }
