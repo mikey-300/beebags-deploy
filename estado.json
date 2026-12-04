@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-2135-8018",
-  "sha256": "3a75eed986b139919605a1355892528cdaf38a2039fd9a25fafb76817626e447",
-  "nota": "seguridad: lectura bbseg-drot0,bbseg-drot1,bbseg-drot2...",
-  "fecha": "2026-12-04T03:35:47.990Z",
+  "paquete": "p-261203-2141-aa94",
+  "sha256": "fc231376b8e640a02e412f45794e5764e99f0232df7a6838716d937b18787edc",
+  "nota": "RH: rol de turnos por grupos (rh.rol_grupo/rol_miembro) y puesto real contra contrato (rh.puesto_real) - rutas /api/rh/v2/rol y /puesto-real, junta Consuelo 3 dic - Mikey 4 dic",
+  "fecha": "2026-12-04T03:41:13.869Z",
   "autor": "alex_",
-  "archivos": 4,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
