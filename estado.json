@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261203-2141-aa94",
-  "sha256": "fc231376b8e640a02e412f45794e5764e99f0232df7a6838716d937b18787edc",
-  "nota": "RH: rol de turnos por grupos (rh.rol_grupo/rol_miembro) y puesto real contra contrato (rh.puesto_real) - rutas /api/rh/v2/rol y /puesto-real, junta Consuelo 3 dic - Mikey 4 dic",
-  "fecha": "2026-12-04T03:41:13.869Z",
+  "paquete": "p-261203-2146-f88e",
+  "sha256": "fa861fce1bf93298fe39702352101d42458f2575370c2bc5b571b486444802e2",
+  "nota": "RH web: rol de turnos por grupos en Asistencia (grupo y turno junto al nombre) y Puesto real contra contrato en Personal - rh-rol.js - Mikey 4 dic",
+  "fecha": "2026-12-04T03:46:11.267Z",
   "autor": "alex_",
   "archivos": 2,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
