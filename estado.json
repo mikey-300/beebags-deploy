@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261205-1557-23df",
-  "sha256": "eaf20bbb0e472f4532e4217aada166d8f777efdf6f5010ee7617d8a186149e4d",
-  "nota": "Planta 3D: escritorios en las camaras de oficina (Administracion, RH, Oficina) que se encienden con letrero cuando la camara ve gente - Mikey 5 dic",
-  "fecha": "2026-12-05T21:57:13.511Z",
+  "paquete": "p-261205-1609-b4fb",
+  "sha256": "ea2d98a80ec7a0ad5af1dd83c022bfd07453564288d326845c2631611c44498c",
+  "nota": "seguridad: lectura bbseg-verif1",
+  "fecha": "2026-12-05T22:09:04.781Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
