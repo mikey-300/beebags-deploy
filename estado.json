@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261204-0042-8b24",
-  "sha256": "812bdc3001410d512073489cd0ba78a1bae13df5f755021282e10de2b678f808",
-  "nota": "planta 3D: en los racks cada producto con su forma y su color real (rollos, tinta, materia prima, bolsas)",
-  "fecha": "2026-12-04T06:42:27.182Z",
+  "paquete": "p-261205-1321-6387",
+  "sha256": "68c8ff3952d5fecc9d0cfbf6410b0fc720a0217c1e97e3ebf49aae6f70a58248",
+  "nota": "Planta 3D: sin sesion sale aviso grande con boton Iniciar sesion y se recarga sola al entrar (antes se veia vacia: racks, gente y maquinas sin datos por HTTP 401) - Mikey 5 dic",
+  "fecha": "2026-12-05T19:21:06.778Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
