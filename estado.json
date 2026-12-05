@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1644-7671",
-  "sha256": "3884e8b172adbb6c7c2fe49d80de97bacfa2a66b073a0aea543fc8c163217190",
-  "nota": "WhatsApp: el envio espera hasta 40 s a que reconecte antes de fallar (se cae segundos cada 50 min y el aviso se perdia) - 5 dic",
-  "fecha": "2026-12-05T22:44:35.524Z",
+  "paquete": "p-261205-1646-f74a",
+  "sha256": "f6b297895b0277fd2d1ea352b49e8837ac3914e1bc4b8a463d8d2458d47f713c",
+  "nota": "seguridad: lectura bbseg-verif10",
+  "fecha": "2026-12-05T22:46:50.919Z",
   "autor": "alex_",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
