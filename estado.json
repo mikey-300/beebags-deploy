@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1621-dd62",
-  "sha256": "659226d0ffc312b248c311015b27ba9af59e788cba12b63dacfec3622eed2f7d",
-  "nota": "seguridad: lectura bbseg-verif7",
-  "fecha": "2026-12-05T22:21:29.053Z",
+  "paquete": "p-261205-1624-a603",
+  "sha256": "9b47d57cc3b0ed177db728c5067dccce1eb10c89640754e576e18f8e0d0a80a6",
+  "nota": "Reinicio para reconectar WhatsApp (llevaba 15 min en Connection Failure); se resube rol.js sin cambios - 5 dic",
+  "fecha": "2026-12-05T22:24:31.003Z",
   "autor": "alex_",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
