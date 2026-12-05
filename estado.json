@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261205-1619-0024",
-  "sha256": "b02c7219fc4585baa4671aeab615dac266e1ab88f87ad4fdff15d338752ae23d",
-  "nota": "seguridad: lectura bbseg-verif6",
-  "fecha": "2026-12-05T22:19:30.634Z",
+  "paquete": "p-261205-1621-dd62",
+  "sha256": "659226d0ffc312b248c311015b27ba9af59e788cba12b63dacfec3622eed2f7d",
+  "nota": "seguridad: lectura bbseg-verif7",
+  "fecha": "2026-12-05T22:21:29.053Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
