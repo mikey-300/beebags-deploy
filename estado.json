@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261205-1646-f74a",
-  "sha256": "f6b297895b0277fd2d1ea352b49e8837ac3914e1bc4b8a463d8d2458d47f713c",
-  "nota": "seguridad: lectura bbseg-verif10",
-  "fecha": "2026-12-05T22:46:50.919Z",
+  "paquete": "p-261205-1712-36dc",
+  "sha256": "628600dcdf7a3b3fc723d4bec8b7864ff5157716b9e91493e96d691dc5c373a6",
+  "nota": "Planta 3D: marca la carga o descarga del anden (por registrar / registrada / SIN REGISTRO) y el resumen del dia - Mikey 5 dic",
+  "fecha": "2026-12-05T23:12:54.226Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
