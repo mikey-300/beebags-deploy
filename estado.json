@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1637-70c9",
-  "sha256": "ea3fbb95b39d5de27d178fbf8bcb659ece41ce1c3e48c6e6c9d1b151ebe2064e",
-  "nota": "seguridad: lectura bbseg-verif9",
-  "fecha": "2026-12-05T22:37:50.684Z",
+  "paquete": "p-261205-1639-1f90",
+  "sha256": "85f36b1d6e6d741bbe0f3f809a6bc22a872ec218fe767ff4bd3c830fd855b14a",
+  "nota": "WhatsApp: tomar la version vigente de web.whatsapp.com (la de GitHub da 404 y WhatsApp rechazaba con 405 desde las 16:09) - 5 dic",
+  "fecha": "2026-12-05T22:39:29.929Z",
   "autor": "alex_",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
