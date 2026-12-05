@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1632-2656",
-  "sha256": "202adaba89712ad22dcde3466eab86df724f2682fcd19d74ef1b508a50157402",
-  "nota": "WhatsApp: registrar el codigo y motivo cuando se cierra la conexion (diagnostico: no conecta desde las 16:09) - 5 dic",
-  "fecha": "2026-12-05T22:32:04.679Z",
+  "paquete": "p-261205-1635-8e01",
+  "sha256": "9ec694c4f458c9a9ea0b19c16d69555ce3c22cbe69626bc0c1f17cc1c90c598b",
+  "nota": "seguridad: lectura bbseg-verif8",
+  "fecha": "2026-12-05T22:35:29.697Z",
   "autor": "alex_",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
