@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1338-f465",
-  "sha256": "435f250dbc582fc2fb03d6417b66eb1b84d5123dda79b7837ea68ffef1b5f932",
-  "nota": "Spunbond: OP automatica SIN maquina al confirmar pedido de Miguel Esteban (crearOpsDePedidoTela, reintenta mientras sincroniza) y la maquina se escoge al capturar el primer rollo (se guarda en la OP); ruta /captura/op-auto - Mikey 4-5 dic",
-  "fecha": "2026-12-05T19:38:55.930Z",
+  "paquete": "p-261205-1557-23df",
+  "sha256": "eaf20bbb0e472f4532e4217aada166d8f777efdf6f5010ee7617d8a186149e4d",
+  "nota": "Planta 3D: escritorios en las camaras de oficina (Administracion, RH, Oficina) que se encienden con letrero cuando la camara ve gente - Mikey 5 dic",
+  "fecha": "2026-12-05T21:57:13.511Z",
   "autor": "alex_",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
