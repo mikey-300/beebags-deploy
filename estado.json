@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261205-1712-36dc",
-  "sha256": "628600dcdf7a3b3fc723d4bec8b7864ff5157716b9e91493e96d691dc5c373a6",
-  "nota": "Planta 3D: marca la carga o descarga del anden (por registrar / registrada / SIN REGISTRO) y el resumen del dia - Mikey 5 dic",
-  "fecha": "2026-12-05T23:12:54.226Z",
+  "paquete": "p-261205-1925-2f4f",
+  "sha256": "cc9879c27a05fe8e2b5a9c18b5892b77fb13487444c9c0e0d1e29d9e2e5f8973",
+  "nota": "Planta 3D almacen: formas por tipo (cubeta de tinta, tarima con cajas, costales, bulto de bolsas, hielera), un producto de cada tipo por rack y colores que faltaban - Mikey 5 dic",
+  "fecha": "2026-12-06T01:25:45.089Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
