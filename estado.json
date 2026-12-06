@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261205-1925-2f4f",
-  "sha256": "cc9879c27a05fe8e2b5a9c18b5892b77fb13487444c9c0e0d1e29d9e2e5f8973",
-  "nota": "Planta 3D almacen: formas por tipo (cubeta de tinta, tarima con cajas, costales, bulto de bolsas, hielera), un producto de cada tipo por rack y colores que faltaban - Mikey 5 dic",
-  "fecha": "2026-12-06T01:25:45.089Z",
+  "paquete": "p-261205-1959-8e1f",
+  "sha256": "63d00854ab499588b8ea4694ac8a09ffc4834dc827ada8ac8fee2ce9ec913052",
+  "nota": "Planta 3D: camara en grande muestra la foto de inmediato y dice si es video o foto (ticket 21)",
+  "fecha": "2026-12-06T01:59:23.941Z",
   "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
