@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261205-1959-8e1f",
-  "sha256": "63d00854ab499588b8ea4694ac8a09ffc4834dc827ada8ac8fee2ce9ec913052",
-  "nota": "Planta 3D: camara en grande muestra la foto de inmediato y dice si es video o foto (ticket 21)",
-  "fecha": "2026-12-06T01:59:23.941Z",
-  "autor": "alex_",
-  "archivos": 1,
+  "paquete": "p-261207-1043-61dd",
+  "sha256": "3e98747bbaaee8191f78f5c54f4ace956fd0b13fa6c3e8c7555404e2f4df2aa1",
+  "nota": "seguridad: lectura bbseg-dnorma0,bbseg-dnorma1,bbseg-dnorma2...",
+  "fecha": "2026-12-07T16:43:33.775Z",
+  "autor": "MIGUEL",
+  "archivos": 7,
   "reinicio": false,
   "pausado": false
 }
