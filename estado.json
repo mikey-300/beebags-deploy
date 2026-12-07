@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1251-32af",
-  "sha256": "a8294dcd185c731773572057d835d003566fe09a3e8a807b3b35f49afa199c5f",
-  "nota": "Planta 3D: maquinas de spunbond con planta baja + 2 pisos (antes 3 plataformas)",
-  "fecha": "2026-12-07T18:51:05.007Z",
+  "paquete": "p-261207-1253-9e58",
+  "sha256": "cbd35f88415d6b04799195a4eb2fd0250ac1b0afd6cbbdce1996317635d2f72d",
+  "nota": "seguridad: lectura bbseg-aprexplora",
+  "fecha": "2026-12-07T18:53:42.604Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
