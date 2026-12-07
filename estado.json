@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1049-38cf",
-  "sha256": "0671408cbdca4fe6d64da25b5cc10539948274cfa9c1af81a95d39ccf8941c3c",
+  "paquete": "p-261207-1051-d9b8",
+  "sha256": "22b94ecf27133629fea10393528e4cdb70ca624cb34ca2c7bc4054f7493ac17e",
   "nota": "Paquete SEDEMA: agrega las 5 facturas (CFDI) de SOM 360 A-182 a A-186 y actualiza remisiones de SOM",
-  "fecha": "2026-12-07T16:49:13.255Z",
+  "fecha": "2026-12-07T16:51:38.386Z",
   "autor": "MIGUEL",
   "archivos": 2,
   "reinicio": true,
