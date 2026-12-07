@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1539-81cd",
-  "sha256": "75484b4ad01fc35833e83fbd3253219e2adf21b2b2be87081fe3047da9abe80d",
-  "nota": "seguridad: lectura bbseg-dcuadre0,bbseg-dcuadre1,bbseg-dcuadre2...",
-  "fecha": "2026-12-07T21:39:36.520Z",
+  "paquete": "p-261207-1542-4160",
+  "sha256": "d1e1526db7c6b15f9412f0b59a002423b32309a888b89e6d81a4662cc00037ae",
+  "nota": "Planta 3D: alrededores reales (calles, autopista, canal, naves vecinas, colonia, arboles)",
+  "fecha": "2026-12-07T21:42:09.654Z",
   "autor": "MIGUEL",
-  "archivos": 4,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
