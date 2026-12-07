@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1621-f9ad",
-  "sha256": "b072b544a05d78422b51752fc48cf8e9bd332531c106b73ab69d0669217a1ac5",
-  "nota": "seguridad: lectura bbseg-cel-rec8",
-  "fecha": "2026-12-07T22:21:22.138Z",
+  "paquete": "p-261207-1624-06a4",
+  "sha256": "c9cc524e68c763ee4f7fcf37857af2f56c02ac5fa6e1024d2a0f80539597e3c8",
+  "nota": "cuadre de salidas: la foto que cita vales de varias salidas se liga a todas",
+  "fecha": "2026-12-07T22:24:18.025Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
