@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1609-fe1c",
-  "sha256": "526653bb516a5ff4d5254e38095b024c69fb5492ed20c500e36b68170f218ca1",
-  "nota": "seguridad: lectura bbseg-dvigrupo0,bbseg-dvigrupo1",
-  "fecha": "2026-12-07T22:09:44.032Z",
+  "paquete": "p-261207-1612-8a89",
+  "sha256": "c5003720e3d97e0ed53b55d3019363a15bd20026fc582e37da8e71100674cec7",
+  "nota": "Planta 3D: colonia al sur del canal, sin casas sobre calles ni canal",
+  "fecha": "2026-12-07T22:12:27.999Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
