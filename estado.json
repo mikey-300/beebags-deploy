@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1630-721e",
-  "sha256": "c1d570eb93f37332bd899b8b30f67bbc07c0e51387af36926f868a97c123b697",
-  "nota": "Planta 3D: lista de maquinas con estado, area, gente y si la lectura es exacta o aproximada",
-  "fecha": "2026-12-07T22:30:38.943Z",
+  "paquete": "p-261207-1644-d2a2",
+  "sha256": "a2704ff17e8360bc0752a4dd4fa732ef229bb8607f32058e318a7be0c64dcb15",
+  "nota": "seguridad: lectura bbseg-dwa0,bbseg-dwa1,bbseg-dwa2...",
+  "fecha": "2026-12-07T22:44:12.855Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 13,
   "reinicio": false,
   "pausado": false
 }
