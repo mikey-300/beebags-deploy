@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1333-0445",
-  "sha256": "7bf8194fb7e722351eb49b6f672216c0f52e6f3ba5d7c76cd7424f31d2888897",
-  "nota": "planta 3D: al refrescar los racks ya no se tapan los rollos y bolsas con bloques de colores",
-  "fecha": "2026-12-07T19:33:20.800Z",
+  "paquete": "p-261207-1347-11bc",
+  "sha256": "65da09210760af2d5f798a2c985f82f9a77f540dbd7b6650aa12ff91e6d24ee3",
+  "nota": "planta 3D: camaras con figura de camara, personas con figura de persona y aviso con rombo rojo (ya no puntos iguales)",
+  "fecha": "2026-12-07T19:47:20.015Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
