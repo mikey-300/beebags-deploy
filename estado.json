@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1158-93e2",
-  "sha256": "993c00244f5e82a9cc2f5d8f6ccaca3668583954e5e720fd941d1f2b574e404a",
-  "nota": "seguridad: lectura bbseg-dconsulta-camaras.html0,bbseg-dconsulta-camaras.html1,bbseg-redexplora2",
-  "fecha": "2026-12-07T17:58:02.583Z",
+  "paquete": "p-261207-1207-ba84",
+  "sha256": "d7ace72bda45b56d97aed99e34b95e89a609a637726b134d322971fcd020a96d",
+  "nota": "seguridad: lectura bbseg-dconscam0,bbseg-dconscam1,bbseg-redexplora2",
+  "fecha": "2026-12-07T18:07:32.605Z",
   "autor": "MIGUEL",
   "archivos": 3,
   "reinicio": false,
