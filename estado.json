@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1517-6b94",
-  "sha256": "98cc26ccbf9bc332705d72126f7dfb814f603a1bff0d23409206a0339101980c",
-  "nota": "seguridad: lectura bbseg-sekagate2",
-  "fecha": "2026-12-07T21:17:22.748Z",
+  "paquete": "p-261207-1519-97a5",
+  "sha256": "4d332f4627e11c3a82f6a771e5090d3f6f24d601b30799c82d49f7c2df99aac6",
+  "nota": "pg-admin: el paso con llave a SEKA OS va fuera de /api",
+  "fecha": "2026-12-07T21:19:35.569Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
