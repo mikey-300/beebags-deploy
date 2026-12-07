@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1717-dccc",
-  "sha256": "f3fb6417d3fe674f786afb89c5fcce99875b97229765a129751d533131a9bbb4",
-  "nota": "Relacion de vigilancia se llena sola con el grupo de Vigilancia (ticket 16)",
-  "fecha": "2026-12-07T23:17:36.715Z",
+  "paquete": "p-261207-1717-d381",
+  "sha256": "7dd90b293dfdd7b7334fc01b304bdefb3cb9fac7e3b107b40b8bd898f7ed9069",
+  "nota": "planta 3D: maquinas sin medicion propia ya no salen en verde (torreta gris)",
+  "fecha": "2026-12-07T23:17:56.250Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
