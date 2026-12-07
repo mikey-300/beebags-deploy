@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1229-79d7",
-  "sha256": "9c0a44267a0231e1b327025c5c4ecd4e8b0c28d7b20e09fb44a3bc2d6b77bd09",
-  "nota": "red.html: texto de hoy/ayer",
-  "fecha": "2026-12-07T18:29:42.792Z",
+  "paquete": "p-261207-1236-bbe0",
+  "sha256": "681dafa5de824f09f9774ff871a4b1753431885be104d6fa008f071510f09a0d",
+  "nota": "seguridad: lectura bbseg-redexplora4",
+  "fecha": "2026-12-07T18:36:35.074Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
