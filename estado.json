@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1545-bca3",
-  "sha256": "52ca0ccebdf7152877bd575f3f66f2972d042e2d9e30c4910e58c1910a95ff50",
-  "nota": "Planta 3D: personas quietas en lugar libre frente a su camara, nunca encima de maquinas",
-  "fecha": "2026-12-07T21:45:26.701Z",
+  "paquete": "p-261207-1549-fddb",
+  "sha256": "17aa59f1de13831e88e224122063dd3443d163a0967400d46286ddc409951d26",
+  "nota": "Planta 3D: personas se reacomodan cuando cambian racks o maquinas",
+  "fecha": "2026-12-07T21:49:50.307Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
