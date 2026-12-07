@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1613-daa9",
-  "sha256": "9bc9e57a2460727dfd8a6d6e215bdba2171683e132ac73af8ee9fa1be4a0a6b1",
-  "nota": "grupos de WhatsApp: registra en silencio los demas grupos en data/grupos (aparte de Vigilancia) y da resumen por grupo",
-  "fecha": "2026-12-07T22:13:34.184Z",
+  "paquete": "p-261207-1621-f9ad",
+  "sha256": "b072b544a05d78422b51752fc48cf8e9bd332531c106b73ab69d0669217a1ac5",
+  "nota": "seguridad: lectura bbseg-cel-rec8",
+  "fecha": "2026-12-07T22:21:22.138Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
