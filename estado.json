@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1519-97a5",
-  "sha256": "4d332f4627e11c3a82f6a771e5090d3f6f24d601b30799c82d49f7c2df99aac6",
-  "nota": "pg-admin: el paso con llave a SEKA OS va fuera de /api",
-  "fecha": "2026-12-07T21:19:35.569Z",
+  "paquete": "p-261207-1524-5365",
+  "sha256": "07d89fea6474d5c92f6be79112ab241a218b9e61dfe05a1d7a9ee7cef536267c",
+  "nota": "SEKA OS v9: la planta abre en el 3D",
+  "fecha": "2026-12-07T21:24:32.845Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": true,
+  "archivos": 8,
+  "reinicio": false,
   "pausado": false
 }
