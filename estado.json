@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1651-41f4",
-  "sha256": "ba89033e8eaacac69a17db0da6d47d88581d146c4d77ea2193d31cd9aa744c73",
-  "nota": "ordenes de Mikey y Alejandro por WhatsApp hacia Ops: modulo ordenes-jefe, gancho en el chat privado y rutas",
-  "fecha": "2026-12-07T22:51:34.784Z",
+  "paquete": "p-261207-1654-2cfa",
+  "sha256": "69d5f25e3c1fb3ccbc2620f7ca1cf1a802ed4e15cde77856ef4cfc10d3706f1a",
+  "nota": "seguridad: lectura bbseg-cel-rec9",
+  "fecha": "2026-12-07T22:54:43.502Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
