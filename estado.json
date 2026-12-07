@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1443-0a13",
-  "sha256": "bf686b7488d80d786f1e20eb4fb62fa6144e1c19091a47387a989be7816adbc4",
-  "nota": "seguridad: lectura bbseg-sekap3d",
-  "fecha": "2026-12-07T20:43:12.717Z",
+  "paquete": "p-261207-1444-6474",
+  "sha256": "f1ce5490be23dda9b9f3f5a9a241422358e924d18ee755a9dd09a4ebb46f4ac2",
+  "nota": "planta 3D: al picar una maquina sale su ficha (foto y modelo, camara que la mide con su zona, grafica de movimiento y otros angulos)",
+  "fecha": "2026-12-07T20:44:31.575Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
