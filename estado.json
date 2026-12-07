@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1409-2cb2",
-  "sha256": "daea3759b4a85a0d4bfabdc180c50455111174e1c6b5035c9cf8dd0f09f494f1",
-  "nota": "planta 3D: cada camara mira a su area, las de afuera en poste, personas delante de su camara y con foto al picarles, vehiculo dentro del patio",
-  "fecha": "2026-12-07T20:09:00.080Z",
+  "paquete": "p-261207-1419-eece",
+  "sha256": "8920f1725109fb841d85fee175354a1eeec4db39ff8d833be5a4433e45d03841",
+  "nota": "seguridad: lectura bbseg-sekavivo7",
+  "fecha": "2026-12-07T20:19:43.088Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
