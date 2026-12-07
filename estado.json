@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1155-cd63",
-  "sha256": "c97a69803e44a20a6901d9f51481c5cf914f40911d7220ecab4aeb8786154a63",
-  "nota": "seguridad: lectura bbseg-redexplora",
-  "fecha": "2026-12-07T17:55:44.424Z",
+  "paquete": "p-261207-1158-93e2",
+  "sha256": "993c00244f5e82a9cc2f5d8f6ccaca3668583954e5e720fd941d1f2b574e404a",
+  "nota": "seguridad: lectura bbseg-dconsulta-camaras.html0,bbseg-dconsulta-camaras.html1,bbseg-redexplora2",
+  "fecha": "2026-12-07T17:58:02.583Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 3,
   "reinicio": false,
   "pausado": false
 }
