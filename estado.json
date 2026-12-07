@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1242-967a",
-  "sha256": "e71a62b6dc7277b6f55ab8ccb07960fe48048d9b490efc8f3b062f3a7d0f9a3a",
-  "nota": "Ojo de Dios: en vivo por internet cuando la PC de camaras no esta en la red de oficina (fotos seguidas)",
-  "fecha": "2026-12-07T18:42:11.124Z",
+  "paquete": "p-261207-1242-01c6",
+  "sha256": "cdbc6f58ba195365896e8cd51508d46a12f4a266330422ec48bef13afd079a0f",
+  "nota": "seguridad: lectura bbseg-redcerebro",
+  "fecha": "2026-12-07T18:42:50.794Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
