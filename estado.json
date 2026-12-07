@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1419-eece",
-  "sha256": "8920f1725109fb841d85fee175354a1eeec4db39ff8d833be5a4433e45d03841",
-  "nota": "seguridad: lectura bbseg-sekavivo7",
-  "fecha": "2026-12-07T20:19:43.088Z",
+  "paquete": "p-261207-1430-d159",
+  "sha256": "db6b57b70f654eb301be103a42ceeace31ce2197b4acf96b291c73d7e5b7043c",
+  "nota": "SEKA OS v8: plano de estado de maquinas sin letreros encimados",
+  "fecha": "2026-12-07T20:30:58.869Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 8,
   "reinicio": false,
   "pausado": false
 }
