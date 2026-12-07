@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1524-5365",
-  "sha256": "07d89fea6474d5c92f6be79112ab241a218b9e61dfe05a1d7a9ee7cef536267c",
-  "nota": "SEKA OS v9: la planta abre en el 3D",
-  "fecha": "2026-12-07T21:24:32.845Z",
+  "paquete": "p-261207-1529-9651",
+  "sha256": "79727be0c1b61f91bae80d819f04877a43c0feb49cce5cfe76358972dd5c3992",
+  "nota": "seguridad: lectura bbseg-cel-rec1",
+  "fecha": "2026-12-07T21:29:13.941Z",
   "autor": "MIGUEL",
-  "archivos": 8,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
