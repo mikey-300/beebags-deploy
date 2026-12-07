@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1142-db35",
-  "sha256": "a03049011421eda7b754c246c155248af47c6cde90365bc546647bc6ba8a68ad",
-  "nota": "Planta 3D: camara en grande en vivo por internet (4 imagenes por segundo) + pagina de consulta de grabaciones",
-  "fecha": "2026-12-07T17:42:44.202Z",
+  "paquete": "p-261207-1146-a1c1",
+  "sha256": "cfcf52381d6ff0249b3bf0e19f2ba1aaa545001b744a30fbcde1f25259f012c0",
+  "nota": "seguridad: lectura bbseg-red9am",
+  "fecha": "2026-12-07T17:46:27.315Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
