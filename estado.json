@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1715-f014",
-  "sha256": "05bcc492cb6a9f442af07c2f2445258e946a5d24c11fa1fa9a6f810bc5f75233",
-  "nota": "seguridad: lectura bbseg-dvrel20,bbseg-dvrel21,bbseg-dvrel22...",
-  "fecha": "2026-12-07T23:15:48.941Z",
+  "paquete": "p-261207-1717-dccc",
+  "sha256": "f3fb6417d3fe674f786afb89c5fcce99875b97229765a129751d533131a9bbb4",
+  "nota": "Relacion de vigilancia se llena sola con el grupo de Vigilancia (ticket 16)",
+  "fecha": "2026-12-07T23:17:36.715Z",
   "autor": "MIGUEL",
-  "archivos": 7,
-  "reinicio": false,
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
