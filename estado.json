@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1549-fddb",
-  "sha256": "17aa59f1de13831e88e224122063dd3443d163a0967400d46286ddc409951d26",
-  "nota": "Planta 3D: personas se reacomodan cuando cambian racks o maquinas",
-  "fecha": "2026-12-07T21:49:50.307Z",
+  "paquete": "p-261207-1550-6601",
+  "sha256": "6b13e7debe94b8c71ea2d946d2a50c075ea9699f5d0495d61fc93cda7c9111d3",
+  "nota": "cuadre de salidas: separa mercancia de movimientos de gente, pie por album, folio de dias cercanos",
+  "fecha": "2026-12-07T21:50:10.953Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
