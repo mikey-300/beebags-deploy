@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1242-01c6",
-  "sha256": "cdbc6f58ba195365896e8cd51508d46a12f4a266330422ec48bef13afd079a0f",
-  "nota": "seguridad: lectura bbseg-redcerebro",
-  "fecha": "2026-12-07T18:42:50.794Z",
+  "paquete": "p-261207-1243-b759",
+  "sha256": "d6fb92fecd68dfa33887463d1c09ba047315127daf8f7826eb499094709892f3",
+  "nota": "Consulta de grabaciones: si el sistema no alcanza la PC de camaras, liga para abrirla en esa PC",
+  "fecha": "2026-12-07T18:43:38.998Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
