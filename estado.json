@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1655-6760",
-  "sha256": "7748e760d50ec4720b456fa0f89d75efcb4918f83d53a6c803c129f1a54011dc",
-  "nota": "seguridad: lectura bbseg-dvrel0,bbseg-dvrel1,bbseg-dvrel2...",
-  "fecha": "2026-12-07T22:55:30.566Z",
+  "paquete": "p-261207-1658-04ba",
+  "sha256": "bd047d99048bf7d7130741aeb8620a9a2a4d59164dbcdf7b0c29f07a4f8e27ee",
+  "nota": "red.html v3: mapa vivo de la red a pantalla completa, ficha por equipo y como funciona",
+  "fecha": "2026-12-07T22:58:06.142Z",
   "autor": "MIGUEL",
-  "archivos": 7,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
