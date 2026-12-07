@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1510-cf31",
-  "sha256": "eed7df28f61c3cbd3687971af2e4fec4a3c31b66f48666d333fcd5253760b0e3",
-  "nota": "planta 3D: alrededores reales segun el satelite (cancha, Av. Ferrocarril, calle San Rafael, canal, naves vecinas)",
-  "fecha": "2026-12-07T21:10:48.316Z",
+  "paquete": "p-261207-1513-fbc1",
+  "sha256": "e7d9e12f5438e8098aeb388830b20db82c39d40404b0e57461071a04bdda9759",
+  "nota": "pg-admin: paso con llave a SEKA OS para el link de Vercel",
+  "fecha": "2026-12-07T21:13:13.387Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
