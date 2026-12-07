@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261207-1508-5924",
-  "sha256": "9363e7f829eafb93dd4ef2999de3532dcf465636d137e5eddf9170e541d80852",
-  "nota": "seguridad: lectura bbseg-sekacf",
-  "fecha": "2026-12-07T21:08:57.740Z",
+  "paquete": "p-261207-1510-cf31",
+  "sha256": "eed7df28f61c3cbd3687971af2e4fec4a3c31b66f48666d333fcd5253760b0e3",
+  "nota": "planta 3D: alrededores reales segun el satelite (cancha, Av. Ferrocarril, calle San Rafael, canal, naves vecinas)",
+  "fecha": "2026-12-07T21:10:48.316Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
