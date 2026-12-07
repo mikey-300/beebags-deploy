@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261207-1313-df9d",
-  "sha256": "65b57d7cbb5e47cf786fd22a74ecdc089ced9dc28b191e74bc76fd9494eb8f83",
-  "nota": "Pendientes del equipo de Pedidos en Pedidos y Facturas (visto bueno de correos y MasterEDI)",
-  "fecha": "2026-12-07T19:13:28.777Z",
+  "paquete": "p-261207-1317-bafc",
+  "sha256": "841bada8dd43c433117346c924e0642a46cf5e070646a6a0b2cbdf71940569be",
+  "nota": "seguridad: lectura bbseg-busesp",
+  "fecha": "2026-12-07T19:17:13.352Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
