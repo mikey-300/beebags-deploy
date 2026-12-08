@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-0918-82bd",
-  "sha256": "0416e36cd7ef25d7d0d58eea3ca9eff2e43ff83e3c8bc7857968a4690ead7c9d",
-  "nota": "aprobaciones: facturas aprobadas ya no se regresan a pendiente (y la atorada se cierra sola); correos que solo avisan pasan a la seccion plegada",
-  "fecha": "2026-12-08T15:18:26.607Z",
+  "paquete": "p-261208-0919-6dcf",
+  "sha256": "24b8418bf8ddacddb93072ebcecad2aca450772fc363f6e74da804fd0113a76a",
+  "nota": "seguridad: lectura bbseg-shaoj",
+  "fecha": "2026-12-08T15:19:14.984Z",
   "autor": "alex_",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
