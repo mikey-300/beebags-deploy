@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-1104-3bba",
-  "sha256": "ea10e5eac0818e7b5260cc7e7465f1c26ee1a433b41ae04526681f325cb28038",
-  "nota": "Nueva pagina Lista de precios por cantidad (recalcula con el motor del cotizador)",
-  "fecha": "2026-12-08T17:04:46.695Z",
+  "paquete": "p-261208-1118-d4df",
+  "sha256": "bc89094158997ae37d381b900f9e1241e59be587226c1ffbad64920dceb627f3",
+  "nota": "Cotizador › Lista de precios: boton Lista por cantidad (PDF) con fotos, todo del Cerebro (Mikey 8 dic)",
+  "fecha": "2026-12-08T17:18:21.587Z",
   "autor": "alex",
-  "archivos": 1,
+  "archivos": 2,
   "reinicio": false,
   "pausado": false
 }
