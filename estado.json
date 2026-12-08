@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-0909-43d7",
-  "sha256": "19c30beda9e1ff7c7c6a8482a4ba1f617d569c4cdf85397996157f3392ec4257",
-  "nota": "seguridad: lectura bbseg-dfacmesa8d0,bbseg-dfacmesa8d1,bbseg-dfacmesa8d2...",
-  "fecha": "2026-12-08T15:09:18.704Z",
+  "paquete": "p-261208-0912-5f97",
+  "sha256": "487b4d4117a90424d7af6b70b190bf5b420b81444b810a000a8f14fe10dff7ff",
+  "nota": "planta 3D: camaras del anden miran al patio y el cuarto de la oficina va con su pieza",
+  "fecha": "2026-12-08T15:12:25.709Z",
   "autor": "alex_",
-  "archivos": 12,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
