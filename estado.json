@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-0919-0fbe",
-  "sha256": "fae158e2a98df4b890b483bf21b07cc994b78a1783483a453a80616476d4fdb5",
-  "nota": "red v4: puertos, MAC e IP a la vista, permiso por equipo",
-  "fecha": "2026-12-08T15:19:31.084Z",
+  "paquete": "p-261208-0922-b10d",
+  "sha256": "ce4bea4a3312bc184809b5bddff122ebbd4f34f627e1e0a86e2f5c64f5f463fe",
+  "nota": "whatsapp: lo que Mikey o Alejandro escriben y el agente no resuelve (o menciona ops) pasa a Ops como orden",
+  "fecha": "2026-12-08T15:22:01.690Z",
   "autor": "alex_",
-  "archivos": 3,
+  "archivos": 2,
   "reinicio": true,
   "pausado": false
 }
