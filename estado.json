@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261207-1717-d381",
-  "sha256": "7dd90b293dfdd7b7334fc01b304bdefb3cb9fac7e3b107b40b8bd898f7ed9069",
-  "nota": "planta 3D: maquinas sin medicion propia ya no salen en verde (torreta gris)",
-  "fecha": "2026-12-07T23:17:56.250Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261208-0905-0351",
+  "sha256": "c78a45dc4fae02ab18b3aec5d52c19de9b9e33a408b57c250f5351f0f06669b7",
+  "nota": "seguridad: lectura bbseg-wamanana",
+  "fecha": "2026-12-08T15:05:37.313Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
