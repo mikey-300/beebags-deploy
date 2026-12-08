@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-0922-b10d",
-  "sha256": "ce4bea4a3312bc184809b5bddff122ebbd4f34f627e1e0a86e2f5c64f5f463fe",
-  "nota": "whatsapp: lo que Mikey o Alejandro escriben y el agente no resuelve (o menciona ops) pasa a Ops como orden",
-  "fecha": "2026-12-08T15:22:01.690Z",
+  "paquete": "p-261208-0955-562d",
+  "sha256": "b123ba366db4823df9ea2bcd4f318e418f4ce1a00b10cd59f50bdf2bf1a7f5b4",
+  "nota": "seguridad: lectura bbseg-dfe8d0,bbseg-dfe8d1,bbseg-dfe8d2...",
+  "fecha": "2026-12-08T15:55:11.495Z",
   "autor": "alex_",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 4,
+  "reinicio": false,
   "pausado": false
 }
