@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-0919-6dcf",
-  "sha256": "24b8418bf8ddacddb93072ebcecad2aca450772fc363f6e74da804fd0113a76a",
-  "nota": "seguridad: lectura bbseg-shaoj",
-  "fecha": "2026-12-08T15:19:14.984Z",
+  "paquete": "p-261208-0919-0fbe",
+  "sha256": "fae158e2a98df4b890b483bf21b07cc994b78a1783483a453a80616476d4fdb5",
+  "nota": "red v4: puertos, MAC e IP a la vista, permiso por equipo",
+  "fecha": "2026-12-08T15:19:31.084Z",
   "autor": "alex_",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
