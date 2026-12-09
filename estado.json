@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261209-1624-a351",
-  "sha256": "a32c896fcc2aafb91760cc8136db198e8f418bce5536b8ba0d41ff1ab0e66798",
-  "nota": "camaras: Guardar acomodo se guarda en el servidor si la PC de camaras no esta al alcance; la PC lo baja por el tunel",
-  "fecha": "2026-12-09T22:24:21.316Z",
+  "paquete": "p-261209-1640-debe",
+  "sha256": "3c05da186322682153c1f11afff617aa54c66d12b50f161f8f8922456960bc9b",
+  "nota": "planta 3D: conos de vision y zonas sin cobertura (estimados), nombres nuevos de camaras",
+  "fecha": "2026-12-09T22:40:41.647Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
