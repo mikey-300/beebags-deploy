@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261209-1707-808d",
-  "sha256": "e3560b319fb6e2a57990cb016a1d5499bdf7cf88a6c0203a4079ddc03be87ab7",
-  "nota": "planta-vivo acepta pieza riesgo (calor/riesgo/flujo)",
-  "fecha": "2026-12-09T23:07:23.183Z",
+  "paquete": "p-261209-1719-f0d2",
+  "sha256": "35edfaf211aff9a46652d79be3f1db572d2b39bffc27e9c91c8d54bff3766fad",
+  "nota": "planta-vivo: capas Calor/Riesgo/Flujo/Almacen/PSO00 + ranking; PTZ fuera de cobertura fija",
+  "fecha": "2026-12-09T23:19:08.939Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
