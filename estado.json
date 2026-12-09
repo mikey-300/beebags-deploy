@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-1640-debe",
-  "sha256": "3c05da186322682153c1f11afff617aa54c66d12b50f161f8f8922456960bc9b",
-  "nota": "planta 3D: conos de vision y zonas sin cobertura (estimados), nombres nuevos de camaras",
-  "fecha": "2026-12-09T22:40:41.647Z",
+  "paquete": "p-261209-1641-d804",
+  "sha256": "26b816190d3052d7b8811a6b50f0e30bd9cfaf26f94f03beba999a321874c356",
+  "nota": "camara: conos con abertura y alcance estimados, rumbo estimado, zonas sin cobertura en el plano",
+  "fecha": "2026-12-09T22:41:19.719Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
