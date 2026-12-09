@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-2022-6589",
-  "sha256": "dd6bf390dde639d67db2250fa8b2a783b9f192208b5419a5e7edd8350a534950",
-  "nota": "whatsapp: si el agente le promete a Mikey o Alejandro revisar algo (no puede), pasa a Ops como orden",
-  "fecha": "2026-12-09T02:22:27.278Z",
+  "paquete": "p-261208-2022-fd7b",
+  "sha256": "382b8dfa6cb4b424cde5245ae2a79b658fa3341fd347b1aef02a9b01c1a8ac2a",
+  "nota": "seguridad: lectura bbseg-shaoj",
+  "fecha": "2026-12-09T02:22:57.863Z",
   "autor": "alex_",
   "archivos": 1,
-  "reinicio": true,
+  "reinicio": false,
   "pausado": false
 }
