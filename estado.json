@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-1545-2c81",
-  "sha256": "6b3f266ebd43ab7492deca1df7bf905b783784b5cd68a4b9ffc8be2b4a883d28",
-  "nota": "planta 3D: lee posicion y rumbo de camaras de guardia, c14 en la puerta del almacen, render optimizado (~200 llamadas de dibujo)",
-  "fecha": "2026-12-09T21:45:39.368Z",
+  "paquete": "p-261209-1552-a5cd",
+  "sha256": "462b126d43c38975c49e313cf70623af55f5bb7beca201edd1d223a2acd135c7",
+  "nota": "camara: se puede fijar el rumbo de cada camara en el plano (cono, rueda, sugerencias)",
+  "fecha": "2026-12-09T21:52:36.865Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
