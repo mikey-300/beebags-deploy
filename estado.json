@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261209-1614-f2ee",
-  "sha256": "87c42bc8983e637dea24d391e79e9fd4092aea718dd95029c50e812dfbaa2bb4",
-  "nota": "seguridad: lectura bbseg-dfe12090,bbseg-dfe12091,bbseg-dfe12092...",
-  "fecha": "2026-12-09T22:14:40.873Z",
+  "paquete": "p-261209-1618-04f5",
+  "sha256": "a69e1fd8485fa66db4542e54fa8e11e4784661750da0ff948015ea4d8a8908cd",
+  "nota": "camaras: Guardar acomodo se guarda en el servidor si la PC de camaras no esta al alcance; la PC lo baja por el tunel",
+  "fecha": "2026-12-09T22:18:28.844Z",
   "autor": "MIGUEL",
-  "archivos": 4,
-  "reinicio": false,
+  "archivos": 1,
+  "reinicio": true,
   "pausado": false
 }
