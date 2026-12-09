@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-2033-8091",
-  "sha256": "8e347d561483a5e4ec5dde41936a3b1f72ef2eafb6c7a9cc644c7e6fd0f2202a",
-  "nota": "seguridad: lectura bbseg-redctl1",
-  "fecha": "2026-12-09T02:33:08.342Z",
+  "paquete": "p-261208-2041-149d",
+  "sha256": "cb045d12ccaa5bc4781eac06c0be06141d7d671dc952101c1dee1cbbbe34b118",
+  "nota": "red v5: quien usa el servidor ahora y revisar puertos al momento",
+  "fecha": "2026-12-09T02:41:35.783Z",
   "autor": "alex_",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
