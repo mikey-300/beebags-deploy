@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261208-1118-d4df",
-  "sha256": "bc89094158997ae37d381b900f9e1241e59be587226c1ffbad64920dceb627f3",
-  "nota": "Cotizador › Lista de precios: boton Lista por cantidad (PDF) con fotos, todo del Cerebro (Mikey 8 dic)",
-  "fecha": "2026-12-08T17:18:21.587Z",
-  "autor": "alex",
-  "archivos": 2,
+  "paquete": "p-261208-2016-169d",
+  "sha256": "b8de5edc563d06a6dba42b9b73829f2ca09cb339e1569f50f510042dfcbb39a6",
+  "nota": "seguridad: lectura bbseg-wamanana",
+  "fecha": "2026-12-09T02:16:58.342Z",
+  "autor": "alex_",
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
