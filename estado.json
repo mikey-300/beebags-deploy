@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-1719-f0d2",
-  "sha256": "35edfaf211aff9a46652d79be3f1db572d2b39bffc27e9c91c8d54bff3766fad",
-  "nota": "planta-vivo: capas Calor/Riesgo/Flujo/Almacen/PSO00 + ranking; PTZ fuera de cobertura fija",
-  "fecha": "2026-12-09T23:19:08.939Z",
+  "paquete": "p-261209-1721-213d",
+  "sha256": "ab80e4b338d47f78756a5b0992a352a9ef27984b95ce7bac6fb25db29b76ced0",
+  "nota": "camara: capas Calor/Riesgo/Flujo/Almacen/PSO00 + ranking + Calibrar piso (4 puntos); PTZ fuera de cobertura fija",
+  "fecha": "2026-12-09T23:21:21.202Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
