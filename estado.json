@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261210-0020-4b0a",
-  "sha256": "81bafe94a75e1617adbd4c3ae5fdec358f8cf34e37c6f8edcf953b3c41f52dbc",
-  "nota": "real7: puerta del muro poniente = Puerta al area de gas; Puerta al anden en el muro sur (x -17); boton Techo con 3 modos auto/cerrado/quitado. Acomodo: las 2 Leaders junto a Direccion y Admin recorridas al oeste (-48.5 y -34.5)",
-  "fecha": "2026-12-10T06:20:05.072Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261210-1041-593d",
+  "sha256": "2ef41594e2f84319b733012d2ae1db6d92a39006a8c4c4098665b9fc3031d66d",
+  "nota": "pedidos2d: Cantidad del Pedido de tela se captura en kilos cuando la Unidad de la OC es Kilos (se convierte a rollos al mandar; solo front-end, sin reinicio)",
+  "fecha": "2026-12-10T16:41:25.059Z",
+  "autor": "alex_",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
