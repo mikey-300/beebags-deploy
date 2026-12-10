@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-2043-b73e",
-  "sha256": "71ea1bb78891f8c51f9af07fc3b10db9d404f1337ffad47569c4b74603932f6c",
-  "nota": "planta 3D: capa Material suelto (tarimas y rollos fuera de racks, estimado de fotos 13:30, estorbos en rojo/naranja, panel por area; en vivo desde la pieza riesgo si existe)",
-  "fecha": "2026-12-10T02:43:43.019Z",
+  "paquete": "p-261209-2240-db3d",
+  "sha256": "93eb7ad513db578a2f3e37a8ef78ab0450c3402c7de419540b000d79ec589593",
+  "nota": "Planta 3D real4: racks como tarimas de 25 rollos de 250 m segun inventario, tarimas C&A 1200 m, mesas de empaque con gente en vivo, Cortadoras de lienzos, ficha de rack con sin dato",
+  "fecha": "2026-12-10T04:40:49.016Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
