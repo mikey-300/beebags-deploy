@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-2240-db3d",
-  "sha256": "93eb7ad513db578a2f3e37a8ef78ab0450c3402c7de419540b000d79ec589593",
-  "nota": "Planta 3D real4: racks como tarimas de 25 rollos de 250 m segun inventario, tarimas C&A 1200 m, mesas de empaque con gente en vivo, Cortadoras de lienzos, ficha de rack con sin dato",
-  "fecha": "2026-12-10T04:40:49.016Z",
+  "paquete": "p-261209-2332-3e88",
+  "sha256": "cd7e8c66241b54d52729ff2f58c19c524b2de46d3a0693c814d80e535b9d7da8",
+  "nota": "Planta 3D real5: Racks Centro y Rack C con tarimas de paquetes de rollos (sobrante encima y en pasillos, aro Material suelto); frente a las 2 Leaders junto a Direccion y Admin: mesas con bolsas y 3 racks (el del centro con tarimas de rollos). Acomodo: se quito la Leader de en medio",
+  "fecha": "2026-12-10T05:32:17.368Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
