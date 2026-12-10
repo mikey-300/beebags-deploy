@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-2348-efd0",
-  "sha256": "7d95a101797f0e13f85e67389698b60416f8b41fdf34408f87e5b2095ad90dc4",
-  "nota": "real6: adornos fijos de la camara comedor (cajas, tambos, rollos, tarimas) + puerta al anden marcada en muro poniente de produccion",
-  "fecha": "2026-12-10T05:48:07.865Z",
+  "paquete": "p-261210-0013-84d7",
+  "sha256": "8b9e16f62babdb17d0bfb340c605413ff94f776896966d5d896a20cc0ec66bcf",
+  "nota": "real7: puerta del muro poniente = Puerta al area de gas; Puerta al anden en el muro sur (x -17); boton Techo con 3 modos auto/cerrado/quitado. Acomodo: las 2 Leaders junto a Direccion y Admin recorridas al oeste (-48.5 y -34.5)",
+  "fecha": "2026-12-10T06:13:13.886Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
