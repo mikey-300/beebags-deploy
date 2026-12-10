@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261209-1901-f2fa",
-  "sha256": "2f21a07cec0e775156627053a077ef6d04ef081548b3e6b46df64672b7aa666b",
-  "nota": "planta 3D realista: integra modulos spunbond/serigrafia, reciclado y edificio/patio (arcotecho, barda, anden) + racks del almacen por movimiento 90 dias",
-  "fecha": "2026-12-10T01:01:57.455Z",
+  "paquete": "p-261209-2043-b73e",
+  "sha256": "71ea1bb78891f8c51f9af07fc3b10db9d404f1337ffad47569c4b74603932f6c",
+  "nota": "planta 3D: capa Material suelto (tarimas y rollos fuera de racks, estimado de fotos 13:30, estorbos en rojo/naranja, panel por area; en vivo desde la pieza riesgo si existe)",
+  "fecha": "2026-12-10T02:43:43.019Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
