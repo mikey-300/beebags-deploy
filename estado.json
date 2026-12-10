@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261210-0017-5d6a",
-  "sha256": "d94df3f9b3650198b144004e8961d5332cb4e98ab0b71e726e90dc1e0450cff6",
+  "paquete": "p-261210-0020-4b0a",
+  "sha256": "81bafe94a75e1617adbd4c3ae5fdec358f8cf34e37c6f8edcf953b3c41f52dbc",
   "nota": "real7: puerta del muro poniente = Puerta al area de gas; Puerta al anden en el muro sur (x -17); boton Techo con 3 modos auto/cerrado/quitado. Acomodo: las 2 Leaders junto a Direccion y Admin recorridas al oeste (-48.5 y -34.5)",
-  "fecha": "2026-12-10T06:17:34.837Z",
+  "fecha": "2026-12-10T06:20:05.072Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
