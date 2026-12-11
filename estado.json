@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1559-7a3f",
-  "sha256": "4666be3372f9a4a3de05b1e8131afb0f0e40e1eb6a8c8b35a286430b63f53974",
-  "nota": "Administrativo con datos CIFRADOS (AES-256-GCM, clave en navegador); sin datos legibles en el archivo; Alex 11 dic; solo web; issue #8",
-  "fecha": "2026-12-11T21:59:26.690Z",
+  "paquete": "p-261211-1620-a1b1",
+  "sha256": "a7077bd68f16099564bca234bca3f7133b5c806f8e0f6dfadcb4ac6cdea25b36",
+  "nota": "Administrativo: el Respaldo/Restaurar ahora lleva tambien la vista (letra, anchos, colores, columnas ocultas); archivo sigue cifrado; Alex 11 dic; solo web; issue #8",
+  "fecha": "2026-12-11T22:20:29.527Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
