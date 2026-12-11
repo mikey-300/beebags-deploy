@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261211-1325-d6f0",
-  "sha256": "2c34df336080db8288c578d3a470a9419d903be888b7fe0f6f056acb0712d116",
-  "nota": "Administrativo: entrada en el menu de Direccion (el paquete anterior subio cerebro.html, que no se sirve; el inicio es cerebro2.html); Alex 11 dic; solo web; issue #8",
-  "fecha": "2026-12-11T19:25:38.580Z",
-  "autor": "alex",
+  "paquete": "p-261211-1409-2265",
+  "sha256": "c553468765ba6efd4084f8241543b601c392478e6f4e952fb137f12e4bbda5ed",
+  "nota": "seguridad: lectura bbseg-solancho",
+  "fecha": "2026-12-11T20:09:38.663Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
