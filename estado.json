@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1647-eb74",
-  "sha256": "3f907562dfde1b15bc8fc8feb92c8c5d136dd1e5a8a692bd06287e2588c7f157",
-  "nota": "Administrativo: nueva clave de apertura (a pedido de Alex); archivo cifrado; solo web; issue #8",
-  "fecha": "2026-12-11T22:47:58.546Z",
+  "paquete": "p-261211-1651-6bcd",
+  "sha256": "b8aa451bdcdff13081f234743597e116c9bab4bcea25e2be8ec44e852e37066c",
+  "nota": "Administrativo: pantalla de clave compatible con celulares (sin DecompressionStream, mensajes de error reales, 600k vueltas); archivo cifrado; solo web; issue #8",
+  "fecha": "2026-12-11T22:51:24.010Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
