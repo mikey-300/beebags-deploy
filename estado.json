@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261211-1323-024a",
-  "sha256": "946a358ac994ffc150a38c59e9b2a057d15338ecb3cad156931c766a56efc87a",
-  "nota": "Administrativo: pagina nueva en Dirección (sin datos dentro; se cargan con Restaurar) + entrada en menu; Alex 11 dic; solo web; issue #8",
-  "fecha": "2026-12-11T19:23:08.045Z",
+  "paquete": "p-261211-1325-d6f0",
+  "sha256": "2c34df336080db8288c578d3a470a9419d903be888b7fe0f6f056acb0712d116",
+  "nota": "Administrativo: entrada en el menu de Direccion (el paquete anterior subio cerebro.html, que no se sirve; el inicio es cerebro2.html); Alex 11 dic; solo web; issue #8",
+  "fecha": "2026-12-11T19:25:38.580Z",
   "autor": "alex",
-  "archivos": 5,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
