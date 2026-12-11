@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1141-01be",
-  "sha256": "c79e2cdd49140220466c9eb6094358ce23aa435b4df05a8cdb4151f5b1971d93",
-  "nota": "Almacen: franja Lo que esta pasando en el almacen (racks y anden sin registro, material fuera de lugar, gente de noche) leida de la IA de camaras; Mikey 11 dic; solo web, sin reinicio",
-  "fecha": "2026-12-11T17:41:21.721Z",
+  "paquete": "p-261211-1144-82a6",
+  "sha256": "8390e0d114db48e57f16c8ca377c2e139d63079bff1796ebbd89eb081c294ebd",
+  "nota": "Almacen: la franja Lo que esta pasando arranca cerrada (el estilo tapaba hidden); Mikey 11 dic; solo web",
+  "fecha": "2026-12-11T17:44:49.689Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
