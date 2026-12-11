@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1048-6a6b",
-  "sha256": "597528846cbec408dd161b40dbabad539cb6204953e6a1cb3e360ea9cfedda85",
-  "nota": "Planta 3D contra las camaras (Mikey 11 dic): techo de dos aguas con armaduras en Produccion/Reciclado/Serigrafia, racks ocupados llenos, rollos blancos en torres, almacen spunbond con colores reales y jaula, paneles que no se enciman; solo web, sin reinicio",
-  "fecha": "2026-12-11T16:48:16.503Z",
+  "paquete": "p-261211-1131-45f5",
+  "sha256": "8a901bf450797175133da6059ee7d495be185c757d15da91e8fd287b381e30b4",
+  "nota": "seguridad: lectura bbseg-gatefr",
+  "fecha": "2026-12-11T17:31:21.717Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
