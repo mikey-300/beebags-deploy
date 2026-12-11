@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1651-6bcd",
-  "sha256": "b8aa451bdcdff13081f234743597e116c9bab4bcea25e2be8ec44e852e37066c",
-  "nota": "Administrativo: pantalla de clave compatible con celulares (sin DecompressionStream, mensajes de error reales, 600k vueltas); archivo cifrado; solo web; issue #8",
-  "fecha": "2026-12-11T22:51:24.010Z",
+  "paquete": "p-261211-1659-b52c",
+  "sha256": "7b60ac8ba6d388c1e19faac7cd64670920ccbb1d4eaedb2d9122eacc315b05fd",
+  "nota": "Administrativo: vista de celular (pestañas deslizables, tarjetas en columna, botones y campos grandes, tabla de bancos a lo alto); archivo cifrado; solo web; issue #8",
+  "fecha": "2026-12-11T22:59:23.475Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
