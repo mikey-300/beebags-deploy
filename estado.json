@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1620-a1b1",
-  "sha256": "a7077bd68f16099564bca234bca3f7133b5c806f8e0f6dfadcb4ac6cdea25b36",
-  "nota": "Administrativo: el Respaldo/Restaurar ahora lleva tambien la vista (letra, anchos, colores, columnas ocultas); archivo sigue cifrado; Alex 11 dic; solo web; issue #8",
-  "fecha": "2026-12-11T22:20:29.527Z",
+  "paquete": "p-261211-1630-a1b2",
+  "sha256": "54ef7dc1c3ca659c812e8023350b77934956dcb698f18d2891a00569d814211e",
+  "nota": "Administrativo: saldo Banregio Credito = -12,011,796.92 (credito dispuesto, col I del Excel) en vez de 0; archivo cifrado; Alex 11 dic; solo web; issue #8",
+  "fecha": "2026-12-11T22:30:18.330Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
