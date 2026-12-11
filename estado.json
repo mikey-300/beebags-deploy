@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261211-0803-c0e7",
-  "sha256": "a7a82d439af7a4149a24861dbe6e1edbc135e42fc59a45ff12a0505f1ce6d308",
-  "nota": "Cotizador › Catálogo completo: agregar/quitar insumos por sección y alta de telas con proveedor (Miguel Esteban); solo web, sin reinicio",
-  "fecha": "2026-12-11T14:03:31.686Z",
-  "autor": "alex",
+  "paquete": "p-261211-1045-c780",
+  "sha256": "29fa8e61d03e6589cbc58182fd30b4becbc9d62cd5a91d292974b3afc6954972",
+  "nota": "Planta 3D contra las camaras (Mikey 11 dic): techo de dos aguas con armaduras en Produccion/Reciclado/Serigrafia, racks ocupados llenos, rollos blancos en torres, almacen spunbond con colores reales y jaula, paneles que no se enciman; solo web, sin reinicio",
+  "fecha": "2026-12-11T16:45:27.895Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
