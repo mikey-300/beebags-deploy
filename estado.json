@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261210-1041-593d",
-  "sha256": "2ef41594e2f84319b733012d2ae1db6d92a39006a8c4c4098665b9fc3031d66d",
-  "nota": "pedidos2d: Cantidad del Pedido de tela se captura en kilos cuando la Unidad de la OC es Kilos (se convierte a rollos al mandar; solo front-end, sin reinicio)",
-  "fecha": "2026-12-10T16:41:25.059Z",
-  "autor": "alex_",
+  "paquete": "p-261211-0803-c0e7",
+  "sha256": "a7a82d439af7a4149a24861dbe6e1edbc135e42fc59a45ff12a0505f1ce6d308",
+  "nota": "Cotizador › Catálogo completo: agregar/quitar insumos por sección y alta de telas con proveedor (Miguel Esteban); solo web, sin reinicio",
+  "fecha": "2026-12-11T14:03:31.686Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
