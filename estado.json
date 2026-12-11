@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261211-1421-74e9",
-  "sha256": "2cd3a3cccd53cc62c048c0680db794ee8ce8fabc0486dae391b6136a1d10f48c",
-  "nota": "seguridad: lectura bbseg-opest",
-  "fecha": "2026-12-11T20:21:40.587Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261211-1559-7a3f",
+  "sha256": "4666be3372f9a4a3de05b1e8131afb0f0e40e1eb6a8c8b35a286430b63f53974",
+  "nota": "Administrativo con datos CIFRADOS (AES-256-GCM, clave en navegador); sin datos legibles en el archivo; Alex 11 dic; solo web; issue #8",
+  "fecha": "2026-12-11T21:59:26.690Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
