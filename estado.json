@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1630-a1b2",
-  "sha256": "54ef7dc1c3ca659c812e8023350b77934956dcb698f18d2891a00569d814211e",
-  "nota": "Administrativo: saldo Banregio Credito = -12,011,796.92 (credito dispuesto, col I del Excel) en vez de 0; archivo cifrado; Alex 11 dic; solo web; issue #8",
-  "fecha": "2026-12-11T22:30:18.330Z",
+  "paquete": "p-261211-1647-eb74",
+  "sha256": "3f907562dfde1b15bc8fc8feb92c8c5d136dd1e5a8a692bd06287e2588c7f157",
+  "nota": "Administrativo: nueva clave de apertura (a pedido de Alex); archivo cifrado; solo web; issue #8",
+  "fecha": "2026-12-11T22:47:58.546Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
