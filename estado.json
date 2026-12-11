@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1659-b52c",
-  "sha256": "7b60ac8ba6d388c1e19faac7cd64670920ccbb1d4eaedb2d9122eacc315b05fd",
-  "nota": "Administrativo: vista de celular (pestañas deslizables, tarjetas en columna, botones y campos grandes, tabla de bancos a lo alto); archivo cifrado; solo web; issue #8",
-  "fecha": "2026-12-11T22:59:23.475Z",
+  "paquete": "p-261211-1710-4cc8",
+  "sha256": "a951131338dcc649b9deb95d6308d37b082f22448b7d0fae5e185a3e7346c191",
+  "nota": "Administrativo: Caja chica discreta (sin pestaña visible, 5 toques al título, PIN propio); archivo cifrado; solo web; issue #8",
+  "fecha": "2026-12-11T23:10:34.939Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
