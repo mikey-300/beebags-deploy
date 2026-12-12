@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261211-1710-4cc8",
-  "sha256": "a951131338dcc649b9deb95d6308d37b082f22448b7d0fae5e185a3e7346c191",
-  "nota": "Administrativo: Caja chica discreta (sin pestaña visible, 5 toques al título, PIN propio); archivo cifrado; solo web; issue #8",
-  "fecha": "2026-12-11T23:10:34.939Z",
+  "paquete": "p-261212-1002-91cf",
+  "sha256": "2bc8657ecf978178a30697a088a101d1eb443e6e1b40531c21f9c9554e6500c8",
+  "nota": "Administrativo: tabla «En qué se va el dinero» compacta (columnas juntas); archivo cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T16:02:46.126Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
