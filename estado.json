@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1014-6c0d",
-  "sha256": "5cb24f080d95b37bd5e81084e14465dffb42c3df2dbc7fd9b3b52fe6a79b3194",
-  "nota": "Administrativo: Caja chica con ancho de columnas, letra y alto ajustables (guardados en el respaldo) y pestaña ⋯ a la izquierda; cifrado; solo web; issue #8",
-  "fecha": "2026-12-12T16:14:34.177Z",
+  "paquete": "p-261212-1039-a6be",
+  "sha256": "f3d072579d8cad3132821a8dd2f231f0e529d368651343faa2bbf86a4dedb519",
+  "nota": "Administrativo: en todas las tablas se pueden mover columnas (arrastrar titulo), ajustar ancho (borde) y letra (A-/A+/reset); guardado en el respaldo; cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T16:39:14.331Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
