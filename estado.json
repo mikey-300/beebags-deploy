@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1051-3382",
-  "sha256": "a4998600b40ececefe62578f75f87d953b82bf77754bb38781b73f7782350b7b",
-  "nota": "Administrativo: borde de ancho de columnas visible y mas facil de agarrar (mouse y dedo) + guia sobre cada tabla; cifrado; solo web; issue #8",
-  "fecha": "2026-12-12T16:51:23.362Z",
+  "paquete": "p-261212-1107-2996",
+  "sha256": "3e4832dca2cc8490068e5d113ba5323ead4d82421a457499b2724744b2110d39",
+  "nota": "Administrativo: ancho de columnas sin tope (auto-desplazamiento al borde, sin que se muevan las demas) en todas las tablas, Bancos y Caja chica; cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T17:07:10.592Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
