@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1039-a6be",
-  "sha256": "f3d072579d8cad3132821a8dd2f231f0e529d368651343faa2bbf86a4dedb519",
-  "nota": "Administrativo: en todas las tablas se pueden mover columnas (arrastrar titulo), ajustar ancho (borde) y letra (A-/A+/reset); guardado en el respaldo; cifrado; solo web; issue #8",
-  "fecha": "2026-12-12T16:39:14.331Z",
+  "paquete": "p-261212-1051-3382",
+  "sha256": "a4998600b40ececefe62578f75f87d953b82bf77754bb38781b73f7782350b7b",
+  "nota": "Administrativo: borde de ancho de columnas visible y mas facil de agarrar (mouse y dedo) + guia sobre cada tabla; cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T16:51:23.362Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
