@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1107-2996",
-  "sha256": "3e4832dca2cc8490068e5d113ba5323ead4d82421a457499b2724744b2110d39",
-  "nota": "Administrativo: ancho de columnas sin tope (auto-desplazamiento al borde, sin que se muevan las demas) en todas las tablas, Bancos y Caja chica; cifrado; solo web; issue #8",
-  "fecha": "2026-12-12T17:07:10.592Z",
+  "paquete": "p-261212-1203-7c67",
+  "sha256": "27863d1d319afd20993a8f811fa45d39848691d7b0e465139b6e9d75338d4af7",
+  "nota": "Administrativo: boton Plegar/Desplegar todo (y clic en cada titulo) + folio 1,2,3 en la primera celda de cada tabla; cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T18:03:15.788Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
