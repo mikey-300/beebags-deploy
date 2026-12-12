@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261212-1210-1389",
-  "sha256": "53f94a1bc2f42264e3b239fe3b08dd2a18fc35edb446ea31d7455497f6f185b8",
-  "nota": "RH: folio 1,2,3 en la tabla de Sueldos + boton Plegar/Desplegar todo en Organigrama; Alex 12 dic; solo web; issue #9",
-  "fecha": "2026-12-12T18:10:19.207Z",
+  "paquete": "p-261212-1215-dbbc",
+  "sha256": "bcdacfd6e38d05673f2375fae7fa2c97cfcb655d2e8ba81ddb6f4703b422bbb2",
+  "nota": "RH: sube version de rh-panel.js y rh-organigrama.js en rh-panel.html (Cloudflare guarda los .js 4 h y no se veia el folio/boton); Alex 12 dic; solo web; issue #9",
+  "fecha": "2026-12-12T18:15:52.795Z",
   "autor": "alex",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
