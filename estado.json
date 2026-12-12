@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1008-1ff2",
-  "sha256": "73d1817f634e5cdaaf88a6b75548afcd1e4f5b84ca6280dec4b8cf91723456e8",
-  "nota": "Administrativo: pestaña ⋯ en color rosa TEMPORAL para ubicarla (se revierte despues); cifrado; solo web; issue #8",
-  "fecha": "2026-12-12T16:08:44.435Z",
+  "paquete": "p-261212-1014-6c0d",
+  "sha256": "5cb24f080d95b37bd5e81084e14465dffb42c3df2dbc7fd9b3b52fe6a79b3194",
+  "nota": "Administrativo: Caja chica con ancho de columnas, letra y alto ajustables (guardados en el respaldo) y pestaña ⋯ a la izquierda; cifrado; solo web; issue #8",
+  "fecha": "2026-12-12T16:14:34.177Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
