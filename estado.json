@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261212-1215-dbbc",
-  "sha256": "bcdacfd6e38d05673f2375fae7fa2c97cfcb655d2e8ba81ddb6f4703b422bbb2",
-  "nota": "RH: sube version de rh-panel.js y rh-organigrama.js en rh-panel.html (Cloudflare guarda los .js 4 h y no se veia el folio/boton); Alex 12 dic; solo web; issue #9",
-  "fecha": "2026-12-12T18:15:52.795Z",
+  "paquete": "p-261212-1219-f2f1",
+  "sha256": "6233197052c4f7b209470d7ec534f6abae703dd24515fb69e5889a4d0dc13f1e",
+  "nota": "RH: rh-panel.html con sus finales de linea originales (CRLF); solo cambia el numero de version de rh-panel.js y rh-organigrama.js; Alex 12 dic; solo web; issue #9",
+  "fecha": "2026-12-12T18:19:09.941Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
