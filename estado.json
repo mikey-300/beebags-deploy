@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1226-c580",
-  "sha256": "edcef3e59cd9e5e455b5774ae0776fa84cfd1cafbbe4076a038e6eed909e9d76",
-  "nota": "seguridad: lectura bbseg-sal1703",
-  "fecha": "2026-12-14T18:26:41.579Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1232-aa1f",
+  "sha256": "7771f3806fbf2f2850a71ab33ce540666dcde5ff5a2b3c70c447c6f34269676b",
+  "nota": "Administrativo: anchos de columna automaticos al contenido en todas las tablas + numero de fila 1,2,3 en Bancos + espacio para el filtro del titulo; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T18:32:19.995Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
