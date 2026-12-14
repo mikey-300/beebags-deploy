@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1422-e62d",
-  "sha256": "b581a8398e114975dd80fc4d7adece6c2e93aa49aacaa94b2b747bd6ade6406e",
-  "nota": "seguridad: lectura bbseg-dentjs0,bbseg-dentjs1,bbseg-dentjs2...",
-  "fecha": "2026-12-14T20:22:17.782Z",
+  "paquete": "p-261214-1425-b3d0",
+  "sha256": "bc4c4be70f5d5da36258f3f77494b9993b092cb7dc4c703401df9700b07b5110",
+  "nota": "almacen: aviso de correcciones, se esconde el chip flotante mientras está abierto (celular)",
+  "fecha": "2026-12-14T20:25:11.454Z",
   "autor": "MIGUEL",
-  "archivos": 9,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
