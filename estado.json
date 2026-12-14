@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1353-3695",
-  "sha256": "827af29b9d913e23555b2d2c36beda45496984bdb1c95d56d4ec8c37010abcf5",
-  "nota": "Almacen: aviso del sistema (una vez por equipo) de como se piden las correcciones, con caja para corregir un vale ahi mismo (Mikey 14 dic, ticket 9)",
-  "fecha": "2026-12-14T19:53:04.531Z",
+  "paquete": "p-261214-1412-bfcf",
+  "sha256": "a5ba05441eefb7641390193d20322371421039cf8ea8ab79fced0da348371035",
+  "nota": "Cerebro, pedidos quemados v2 (Mikey 14 dic): tarjetas grandes con foto y color sin cortar; picar un pedido abre su ficha con Ya se entrego (matarlo), Cancelar y Abrir en Pedidos",
+  "fecha": "2026-12-14T20:12:57.404Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
