@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1310-00f2",
-  "sha256": "b75377b52641bb8cd8f8bc385bfbc41e2d0668d9fed70e70ba175e8d76595912",
-  "nota": "Administrativo: Equipos y costo con bolsa Sin asignar, filtro de lista por area y sin duplicados; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T19:10:13.225Z",
-  "autor": "alex",
+  "paquete": "p-261214-1312-67ee",
+  "sha256": "26b2ee8c0f273f5c43740d1cd0e82f886fb8208577279d607dcc5f0980f3bfab",
+  "nota": "Almacen: correccion bloqueada ya no es callejon sin salida: boton Mandarla a Direccion de todos modos (Mikey 14 dic, ticket 8, salida 1661)",
+  "fecha": "2026-12-14T19:12:32.589Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
