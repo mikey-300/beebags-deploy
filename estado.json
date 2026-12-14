@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1502-b237",
-  "sha256": "f8ae96434c3c265ed33922523459d0e5fb021bda7c022787bff2f28197126007",
-  "nota": "Administrativo: Gastos por codigo con teoricos arriba y reales abajo, cada recuadro se pliega con un clic; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:02:02.769Z",
-  "autor": "alex",
+  "paquete": "p-261214-1506-90ba",
+  "sha256": "2fe24e4d00282fdbec2d4f9610928fb6d0e2b82d19d2c15c81cd9a3a270e01b9",
+  "nota": "Cerebro, pedidos quemados v4 (Mikey y Alex 14 dic): ficha especifica (que pasa, existencia en almacen, cronograma, rack y liga de cada vale, dinero que falta) y vista en Lista ademas de Tarjetas",
+  "fecha": "2026-12-14T21:06:03.393Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
