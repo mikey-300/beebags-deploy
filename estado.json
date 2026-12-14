@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1147-ba58",
-  "sha256": "2cb7b73426ae00242cea26aba2fbdd16e26b80899715437996e170231ba69de8",
-  "nota": "seguridad: lectura bbseg-wahoy",
-  "fecha": "2026-12-14T17:47:42.499Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1149-9d4a",
+  "sha256": "0bbc6553630970170edb019dfb8a7ac8a4ff8d2fea85bc7c6111460a1a1a19a2",
+  "nota": "Menu: Tesoreria abre el modulo unificado Tesoreria+Administrativo (sin boton suelto de Administrativo); Alex 14 dic; solo web; issue #10",
+  "fecha": "2026-12-14T17:49:44.764Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
