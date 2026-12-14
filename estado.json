@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1544-e0b0",
-  "sha256": "0324ccda2f0c43858c144fd5dfc7195c86a2b9de1fd95a086a4d657db595f44d",
-  "nota": "Administrativo: tarjeta de gastos teoricos y columna Teorico/mes de la tabla de reales desligadas (cada una se edita libre) + boton traer de la tarjeta; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:44:51.364Z",
-  "autor": "alex",
+  "paquete": "p-261214-1548-895d",
+  "sha256": "ff80aa0b099c572aacab3d9516055330b3498cbe8dac3c30107d3c882d7dec36",
+  "nota": "seguridad: lectura bbseg-camruta",
+  "fecha": "2026-12-14T21:48:51.674Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
