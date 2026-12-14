@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1312-67ee",
-  "sha256": "26b2ee8c0f273f5c43740d1cd0e82f886fb8208577279d607dcc5f0980f3bfab",
-  "nota": "Almacen: correccion bloqueada ya no es callejon sin salida: boton Mandarla a Direccion de todos modos (Mikey 14 dic, ticket 8, salida 1661)",
-  "fecha": "2026-12-14T19:12:32.589Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1316-e973",
+  "sha256": "c6a4c613f794157063ad07dd4865f622f92ee701a1c7ac40b9d960f7e01d9bbc",
+  "nota": "Administrativo: Equipos y costo, lista de personas ahora es desplegable (select) con filtro por area; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T19:16:08.188Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
