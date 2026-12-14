@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1412-bfcf",
-  "sha256": "a5ba05441eefb7641390193d20322371421039cf8ea8ab79fced0da348371035",
-  "nota": "Cerebro, pedidos quemados v2 (Mikey 14 dic): tarjetas grandes con foto y color sin cortar; picar un pedido abre su ficha con Ya se entrego (matarlo), Cancelar y Abrir en Pedidos",
-  "fecha": "2026-12-14T20:12:57.404Z",
+  "paquete": "p-261214-1420-42aa",
+  "sha256": "e263f1f2335f7144e68c93b223b3bb20f395388c46ac2a2ace3b70c590f38ced",
+  "nota": "almacen: aviso emergente de correcciones que pide Dirección (salida 1703: vales 15357, 15366 y la naranja), botón directo a ¿Qué pasó con esta salida? (Mikey 14 dic)",
+  "fecha": "2026-12-14T20:20:56.286Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 2,
   "reinicio": false,
   "pausado": false
 }
