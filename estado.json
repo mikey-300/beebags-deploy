@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1550-7c48",
-  "sha256": "2ac8134d1f11ce2f642a3c5e101091a2e9a24536ffc8d85fad54ad5774cd2846",
-  "nota": "Administrativo: casilla de fila activa en Gastos por codigo y tarjeta de teoricos (fila inmovilizada, tenue y fuera de las sumas); cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:50:02.079Z",
+  "paquete": "p-261214-1604-3826",
+  "sha256": "33cbe8c9a87d0f70d0c830790691501820ac2821e2ecec174cc3ee94ecd55250",
+  "nota": "Administrativo: Catalogo proveedores con las 9 columnas de la hoja + Teorico/mes; Gastos por codigo suma el teorico del catalogo; se quita la tarjeta Gastos TEORICOS; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T22:04:12.467Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
