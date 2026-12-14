@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1439-18b9",
-  "sha256": "32390cd380f2c59f722d53ae355cbffaccedb4fba983b27b8028c534298d6159",
-  "nota": "seguridad: lectura bbseg-anchocampo",
-  "fecha": "2026-12-14T20:39:34.759Z",
+  "paquete": "p-261214-1444-ad94",
+  "sha256": "c4778a471222087d0d1fae005d9e0a0c86ae325fdc578cb9b339b4bb2cccd8c1",
+  "nota": "Pedidos: crear modelo de tela ya no exige Unidad (es opcional desde el 7 oct); bloqueaba el alta, p.ej. ancho 0.175 (Mikey 14 dic, ticket 13)",
+  "fecha": "2026-12-14T20:44:42.329Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
