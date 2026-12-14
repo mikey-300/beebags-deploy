@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1612-9444",
-  "sha256": "f5f6f3a6c93f0a74f9dd520823c60aa7ba362fa362fb9b0a4f6b72ddaf154a6e",
-  "nota": "Administrativo: Catalogo proveedores con el Codigo (#) junto al Proveedor + boton Copiar promedio mensual a Teorico/mes; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T22:12:10.883Z",
-  "autor": "alex",
+  "paquete": "p-261214-1613-9c84",
+  "sha256": "fd7c9791ec211bc4d294198984c7c63d6ac89878abf018dee26bc465b506b101",
+  "nota": "Camaras: relevo por internet (lo que el espejo no tiene se le pide a la PC de camaras y se espera): grabaciones y linea del tiempo sin el cable de oficina (Mikey 14 dic)",
+  "fecha": "2026-12-14T22:13:25.928Z",
+  "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
