@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1608-9fd1",
-  "sha256": "035131c03310a73f17db2a16948dc6d6051549d28f04b9ca6546b829e06f93b4",
-  "nota": "seguridad: lectura bbseg-dfrig0,bbseg-dfrig1,bbseg-dfrig2...",
-  "fecha": "2026-12-14T22:08:03.411Z",
-  "autor": "MIGUEL",
-  "archivos": 4,
+  "paquete": "p-261214-1612-9444",
+  "sha256": "f5f6f3a6c93f0a74f9dd520823c60aa7ba362fa362fb9b0a4f6b72ddaf154a6e",
+  "nota": "Administrativo: Catalogo proveedores con el Codigo (#) junto al Proveedor + boton Copiar promedio mensual a Teorico/mes; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T22:12:10.883Z",
+  "autor": "alex",
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
