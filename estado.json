@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1153-6f00",
-  "sha256": "3b0c8ab0206061c4d9ba8723df0d968ad4b8ce3999bb8d6d96212f6cbcb7a5c0",
-  "nota": "Administrativo: titulo de la pagina «Tesoreria y Administrativo» (modulo unificado); cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T17:53:21.382Z",
-  "autor": "alex",
+  "paquete": "p-261214-1157-00c0",
+  "sha256": "5b351895426676af776e9e9634d8349536261d7fe97dae8db6a79935117a3cee",
+  "nota": "seguridad: lectura bbseg-cpdatos",
+  "fecha": "2026-12-14T17:57:05.874Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
