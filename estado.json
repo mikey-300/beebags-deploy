@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1344-fe20",
-  "sha256": "34c4b1e4f7b8a22cd6bb1a66579288a5e8c62b5188e242797bd1d71b37579cd4",
-  "nota": "seguridad: lectura bbseg-shame",
-  "fecha": "2026-12-14T19:44:20.206Z",
+  "paquete": "p-261214-1345-edc3",
+  "sha256": "8ae6202f4336706ec591bb08ba27fcc0749927f69d741c8d2e96f129d5046c16",
+  "nota": "Miguel Esteban (Alex por Mikey 14 dic): cada remision dice su carta porte y sus vales del almacen, se busca por vale y cada vale se puede marcar pagado (matar por producto)",
+  "fecha": "2026-12-14T19:45:26.812Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
