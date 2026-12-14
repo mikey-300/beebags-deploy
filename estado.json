@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1453-eb49",
-  "sha256": "b1b9db442b142f6c063d9a1dd2afa50484aa52662cdcd7d963efbaa28312661c",
-  "nota": "Administrativo: Gastos por codigo con columnas Teorico/mes, Teorico acum. y Diferencia + tarjeta de gastos teoricos (Gastos Generales) con codigo; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T20:53:40.094Z",
-  "autor": "alex",
+  "paquete": "p-261214-1455-e08f",
+  "sha256": "513a94397db6a60c1df39bfb71c3fb2df06a2f789d3aad1759a27bc719a41685",
+  "nota": "seguridad: lectura bbseg-enthoy",
+  "fecha": "2026-12-14T20:55:49.093Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
