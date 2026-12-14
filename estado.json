@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1232-aa1f",
-  "sha256": "7771f3806fbf2f2850a71ab33ce540666dcde5ff5a2b3c70c447c6f34269676b",
-  "nota": "Administrativo: anchos de columna automaticos al contenido en todas las tablas + numero de fila 1,2,3 en Bancos + espacio para el filtro del titulo; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T18:32:19.995Z",
-  "autor": "alex",
+  "paquete": "p-261214-1238-b167",
+  "sha256": "a1b77a848af111d0c314448245b38680db70da4a87ad49705188b35de9dc4030",
+  "nota": "Cerebro: pedidos quemados en semaforo lo primero; orden quemados, aprobaciones, planta; cotizaciones web arriba de la linea del tiempo (Mikey 14 dic)",
+  "fecha": "2026-12-14T18:38:09.776Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
