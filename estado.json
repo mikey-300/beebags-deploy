@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1528-5b5d",
-  "sha256": "01490f2dd66e61d965f3efc83936a69c3a03eb058ff4ed29b204f8555245a271",
-  "nota": "Administrativo: Gastos por codigo, Promedio mensual junto a Acumulado y Diferencia = promedio - teorico; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:28:01.734Z",
+  "paquete": "p-261214-1537-ea6d",
+  "sha256": "785c6c1142a289208b15ae2e5e6292bac18f33e66a32dd158afa9d4c3c088a09",
+  "nota": "Administrativo: Gastos por codigo, columnas nuevas con cuadrito para editar y tache para quitar; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T21:37:27.426Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
