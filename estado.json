@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261212-1219-f2f1",
-  "sha256": "6233197052c4f7b209470d7ec534f6abae703dd24515fb69e5889a4d0dc13f1e",
-  "nota": "RH: rh-panel.html con sus finales de linea originales (CRLF); solo cambia el numero de version de rh-panel.js y rh-organigrama.js; Alex 12 dic; solo web; issue #9",
-  "fecha": "2026-12-12T18:19:09.941Z",
-  "autor": "alex",
+  "paquete": "p-261214-1103-eac4",
+  "sha256": "c31ab9c1df321909a33367b70b0bb47e2c0c6c6d651b445531dd361d512a233b",
+  "nota": "Planta 3D: la gente se dibuja dentro del area de su camara (papel)",
+  "fecha": "2026-12-14T17:03:13.033Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
