@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1633-61a2",
-  "sha256": "082b5213f22a15c35e573ba82fd70515c409e3eea1126cc7623daf6b3b340e1f",
-  "nota": "seguridad: lectura bbseg-limpiatmp",
-  "fecha": "2026-12-14T22:33:35.735Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1636-f296",
+  "sha256": "c1473cd1a196ca628fa825efad412f6dcb4401c638f0e6e5d99ea4889ab23926",
+  "nota": "Administrativo: doble clic en cifras muestra de donde salen (Costo de conversion con prorrateo y Gastos por codigo con movimientos de Bancos); cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T22:36:58.506Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
