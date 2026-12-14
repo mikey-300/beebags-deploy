@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1444-ad94",
-  "sha256": "c4778a471222087d0d1fae005d9e0a0c86ae325fdc578cb9b339b4bb2cccd8c1",
-  "nota": "Pedidos: crear modelo de tela ya no exige Unidad (es opcional desde el 7 oct); bloqueaba el alta, p.ej. ancho 0.175 (Mikey 14 dic, ticket 13)",
-  "fecha": "2026-12-14T20:44:42.329Z",
+  "paquete": "p-261214-1451-df93",
+  "sha256": "0f5d5c26b7699c5ece80437cf95f857a4348526a0af2821d23b9bc5e79764ec2",
+  "nota": "Cerebro, pedidos quemados v3 (Mikey 14 dic): ficha por renglon con numero de vale y carta porte; se mata por partes con las reglas de entregado (solicitud + aprobacion de Direccion, o entregado sin salida si no hay vales)",
+  "fecha": "2026-12-14T20:51:37.295Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
