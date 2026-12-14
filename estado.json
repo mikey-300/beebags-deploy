@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1509-9bb3",
-  "sha256": "7ce8ea843930173b7fdbcfe4719c30c60216792e0f75c6fe2bef1e48e71e119e",
-  "nota": "Administrativo: Gastos por codigo, columna Teorico/mes a la derecha de Concepto; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:09:04.354Z",
+  "paquete": "p-261214-1517-1362",
+  "sha256": "d6cd0b3f673e3b43e93fa5ef0d02769e7327b0eba3fa4f2769bc909e62587d67",
+  "nota": "Administrativo: Gastos por codigo, columna Diferencia junto a Teorico/mes; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T21:17:02.405Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
