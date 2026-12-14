@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1548-895d",
-  "sha256": "ff80aa0b099c572aacab3d9516055330b3498cbe8dac3c30107d3c882d7dec36",
-  "nota": "seguridad: lectura bbseg-camruta",
-  "fecha": "2026-12-14T21:48:51.674Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1550-7c48",
+  "sha256": "2ac8134d1f11ce2f642a3c5e101091a2e9a24536ffc8d85fad54ad5774cd2846",
+  "nota": "Administrativo: casilla de fila activa en Gastos por codigo y tarjeta de teoricos (fila inmovilizada, tenue y fuera de las sumas); cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T21:50:02.079Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
