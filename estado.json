@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1537-ea6d",
-  "sha256": "785c6c1142a289208b15ae2e5e6292bac18f33e66a32dd158afa9d4c3c088a09",
-  "nota": "Administrativo: Gastos por codigo, columnas nuevas con cuadrito para editar y tache para quitar; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:37:27.426Z",
-  "autor": "alex",
+  "paquete": "p-261214-1542-d41f",
+  "sha256": "e91e4a7d68d7e4fa51b2c73b7e3708ec3532647a6572c88f139e69de53664f75",
+  "nota": "seguridad: lectura bbseg-audita",
+  "fecha": "2026-12-14T21:42:45.011Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
