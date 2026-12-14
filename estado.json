@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1247-9422",
-  "sha256": "340c7dd37347b01559f448e9dea4ee336ef82f026db5ad58e8401eb5de9f9945",
-  "nota": "seguridad: lectura bbseg-dpedjs0,bbseg-dpedjs1,bbseg-dpedjs2...",
-  "fecha": "2026-12-14T18:47:31.560Z",
-  "autor": "MIGUEL",
-  "archivos": 79,
+  "paquete": "p-261214-1255-c717",
+  "sha256": "dd1a8a7bc549df2aa667e1252dc0e8f9b74575866dc3d9c5920f5deee5f6fecd",
+  "nota": "Administrativo: pestana Equipos y costo (organigrama por area>turno>equipo, salario x1.45, mensual x53/12, anual x53, mes a mes teorico y real); cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T18:55:59.336Z",
+  "autor": "alex",
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
