@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1604-3826",
-  "sha256": "33cbe8c9a87d0f70d0c830790691501820ac2821e2ecec174cc3ee94ecd55250",
-  "nota": "Administrativo: Catalogo proveedores con las 9 columnas de la hoja + Teorico/mes; Gastos por codigo suma el teorico del catalogo; se quita la tarjeta Gastos TEORICOS; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T22:04:12.467Z",
-  "autor": "alex",
+  "paquete": "p-261214-1604-b152",
+  "sha256": "1db4f337fd0f2dbd18085638336c9734439336fc6bbcde884eca257938225882",
+  "nota": "seguridad: lectura bbseg-camruta",
+  "fecha": "2026-12-14T22:04:27.427Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
