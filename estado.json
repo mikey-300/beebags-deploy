@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1524-d01e",
-  "sha256": "adf2681e3aee6c2b044063f97ae6c8bd41297391b91bed61ffc6a7d4e32dd669",
-  "nota": "Administrativo: Teorico/mes editable en la tabla de reales y en la tarjeta, sincronizados en los dos sentidos; cifrado; solo web; issue #10",
-  "fecha": "2026-12-14T21:24:19.056Z",
+  "paquete": "p-261214-1528-5b5d",
+  "sha256": "01490f2dd66e61d965f3efc83936a69c3a03eb058ff4ed29b204f8555245a271",
+  "nota": "Administrativo: Gastos por codigo, Promedio mensual junto a Acumulado y Diferencia = promedio - teorico; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T21:28:01.734Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
