@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1451-df93",
-  "sha256": "0f5d5c26b7699c5ece80437cf95f857a4348526a0af2821d23b9bc5e79764ec2",
-  "nota": "Cerebro, pedidos quemados v3 (Mikey 14 dic): ficha por renglon con numero de vale y carta porte; se mata por partes con las reglas de entregado (solicitud + aprobacion de Direccion, o entregado sin salida si no hay vales)",
-  "fecha": "2026-12-14T20:51:37.295Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1453-eb49",
+  "sha256": "b1b9db442b142f6c063d9a1dd2afa50484aa52662cdcd7d963efbaa28312661c",
+  "nota": "Administrativo: Gastos por codigo con columnas Teorico/mes, Teorico acum. y Diferencia + tarjeta de gastos teoricos (Gastos Generales) con codigo; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T20:53:40.094Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
