@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261214-1428-b885",
-  "sha256": "c196137ca68a0f489b7d325678619a1b183f80f4d2c0fde8e7bb8b6335499cd2",
-  "nota": "seguridad: lectura bbseg-ancholog",
-  "fecha": "2026-12-14T20:28:50.375Z",
+  "paquete": "p-261214-1430-df63",
+  "sha256": "947090da7e7d7a46159318866ed83ee22afb42686997b439a458df36cb3af91b",
+  "nota": "almacen: aviso de correcciones reintenta en 5 s si la red falla",
+  "fecha": "2026-12-14T20:30:06.304Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
