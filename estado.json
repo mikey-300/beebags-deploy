@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261214-1309-da31",
-  "sha256": "fd907320512197d760963ac4daf99495ac6cf25f0538b61c254779ca46e0f129",
-  "nota": "seguridad: lectura bbseg-sal1703d",
-  "fecha": "2026-12-14T19:09:23.737Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261214-1310-00f2",
+  "sha256": "b75377b52641bb8cd8f8bc385bfbc41e2d0668d9fed70e70ba175e8d76595912",
+  "nota": "Administrativo: Equipos y costo con bolsa Sin asignar, filtro de lista por area y sin duplicados; cifrado; solo web; issue #10",
+  "fecha": "2026-12-14T19:10:13.225Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
