@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261214-1420-42aa",
-  "sha256": "e263f1f2335f7144e68c93b223b3bb20f395388c46ac2a2ace3b70c590f38ced",
-  "nota": "almacen: aviso emergente de correcciones que pide Dirección (salida 1703: vales 15357, 15366 y la naranja), botón directo a ¿Qué pasó con esta salida? (Mikey 14 dic)",
-  "fecha": "2026-12-14T20:20:56.286Z",
+  "paquete": "p-261214-1422-e62d",
+  "sha256": "b581a8398e114975dd80fc4d7adece6c2e93aa49aacaa94b2b747bd6ade6406e",
+  "nota": "seguridad: lectura bbseg-dentjs0,bbseg-dentjs1,bbseg-dentjs2...",
+  "fecha": "2026-12-14T20:22:17.782Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 9,
   "reinicio": false,
   "pausado": false
 }
