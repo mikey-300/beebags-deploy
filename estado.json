@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261215-1702-6a5a",
-  "sha256": "607bb33d3cf4800b146d2229de3861fdae83fbdff0bb82657c7e6ffd951a8685",
-  "nota": "seguridad: lectura bbseg-dp2dfresco0,bbseg-dp2dfresco1,bbseg-dp2dfresco2...",
-  "fecha": "2026-12-15T23:02:00.404Z",
+  "paquete": "p-261215-1725-de1e",
+  "sha256": "198d343bdce3fbfc813e04f51a6d80f0f0b17aeaee98cccfd924fddce70a7469",
+  "nota": "panel Miguel Esteban: pestana Pedidos de stock (solo web, sin reinicio)",
+  "fecha": "2026-12-15T23:25:55.114Z",
   "autor": "MIGUEL",
-  "archivos": 66,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
