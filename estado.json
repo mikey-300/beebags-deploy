@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1255-70b4",
-  "sha256": "e7dcc0850008ccadb039cc7e4571ca1939b64bac158e2afc13f25f8e030a4d13",
-  "nota": "bb3 16dic: src/renglon-pedido.js NUEVO (inerte, nadie lo carga hasta los paquetes de la noche). Sin reinicio.",
-  "fecha": "2026-12-16T18:55:12.068Z",
+  "paquete": "p-261216-1343-a95b",
+  "sha256": "9246027e1f4f8fd2188b205bf1e38b8bd3211ed85b8cfca2c4d05129a57d565a",
+  "nota": "seguridad: lectura bbseg-dcz50,bbseg-dcz51,bbseg-dcz52...",
+  "fecha": "2026-12-16T19:43:00.053Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 80,
   "reinicio": false,
   "pausado": false
 }
