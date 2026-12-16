@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1645-ef46",
-  "sha256": "c9e9733cdf16179efce531ffde9f9c7c971980ec58b492284f86a1b0df2e0986",
-  "nota": "bb3 N3 (incluye N2): salida de bolsa exige un pedido por renglon, frena SOBRE ENTREGA (forzar+motivo) y liga cada vale a su pedido",
-  "fecha": "2026-12-16T22:45:54.564Z",
+  "paquete": "p-261216-1647-c472",
+  "sha256": "a82274213e5f4b9a67ec67a418bf5d67bc67b93fe6e70153f378a89e587418a4",
+  "nota": "BB-7 RH: Auditoria de faltas (tabla rh.auditoria_falta, ruta /api/rh/v2/auditoria, pestana nueva)",
+  "fecha": "2026-12-16T22:47:57.056Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 4,
   "reinicio": true,
   "pausado": false
 }
