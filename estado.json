@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261216-1410-fbce",
-  "sha256": "9f6cf2fcdbb14d37c0c7608daa9688cb3416d3213b8f4ff9a5cddb30fbba368b",
-  "nota": "BB-5: copia editable por kilo debajo de la lista principal (cotizador)",
-  "fecha": "2026-12-16T20:10:27.341Z",
+  "paquete": "p-261216-1416-ec04",
+  "sha256": "8c460503c8a68b68de80ba36cc40bb0023c97f83d0378229b416442bec63d6ff",
+  "nota": "BB-5: copia editable por kilo a la derecha de la original, mismo tamano (cotizador)",
+  "fecha": "2026-12-16T20:16:43.666Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
