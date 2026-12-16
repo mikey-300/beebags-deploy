@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261216-1643-a611",
-  "sha256": "cb8af3b8f7ad8d19a4b08fbfc3edc14e14d17493936b4d6e3245fe3ece8ae1cb",
-  "nota": "bb3 N1: reconciliarEstados usa Estado de entrega por renglon en vez de ESTADO SALIDAS del viaje",
-  "fecha": "2026-12-16T22:43:36.035Z",
+  "paquete": "p-261216-1645-ef46",
+  "sha256": "c9e9733cdf16179efce531ffde9f9c7c971980ec58b492284f86a1b0df2e0986",
+  "nota": "bb3 N3 (incluye N2): salida de bolsa exige un pedido por renglon, frena SOBRE ENTREGA (forzar+motivo) y liga cada vale a su pedido",
+  "fecha": "2026-12-16T22:45:54.564Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": true,
