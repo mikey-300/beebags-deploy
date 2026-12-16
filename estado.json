@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1358-293d",
-  "sha256": "ebef012aabc1ee38a5104620b06ecb545b7bc79ac672d433074086a257f677f7",
-  "nota": "seguridad: lectura bbseg-dcz50,bbseg-dcz51,bbseg-dcz52...",
-  "fecha": "2026-12-16T19:58:13.820Z",
+  "paquete": "p-261216-1401-18a2",
+  "sha256": "dd9ba0814587f4c0cc61a68ccbc84979cc2f362d96a93c58f6c89254b6fa73c6",
+  "nota": "bb5: Cotizador, copia editable para compartir de la lista tela rollo 1.60 m (solo se agrega un script al final; la original no cambia). Sin reinicio.",
+  "fecha": "2026-12-16T20:01:50.542Z",
   "autor": "MIGUEL",
-  "archivos": 59,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
