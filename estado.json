@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1516-0a2b",
-  "sha256": "221111481571d53d47f077712d297b778e177ba176a4ee3cb2505a9311a7d0ce",
-  "nota": "BB-5: copias editables guardadas en servidor (modulo cotizador-copias-editables, claves cotizador.kgEd/lrEd, archivo propio) + arreglo seccion cerrada; html sobre p-261216-1510-ff9d",
-  "fecha": "2026-12-16T21:16:57.611Z",
-  "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "paquete": "p-261216-1535-5988",
+  "sha256": "6c5d051acf604c38b1f4492dc8d494664937012bc998d98cd5124fcb368e68aa",
+  "nota": "Cotizador: tabla independiente de precio por gramaje (debajo de la lista de rollo 1.60), se llena a mano, PNG/copiar/texto; no toca calculos ni las otras listas. Solo web, sin reinicio.",
+  "fecha": "2026-12-16T21:35:08.498Z",
+  "autor": "alex",
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
