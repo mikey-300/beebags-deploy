@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1647-c472",
-  "sha256": "a82274213e5f4b9a67ec67a418bf5d67bc67b93fe6e70153f378a89e587418a4",
-  "nota": "BB-7 RH: Auditoria de faltas (tabla rh.auditoria_falta, ruta /api/rh/v2/auditoria, pestana nueva)",
-  "fecha": "2026-12-16T22:47:57.056Z",
+  "paquete": "p-261216-1751-e1c7",
+  "sha256": "eca00fb11918d2b929efa0a932b442368bc7b4bddcd74926c3ffb881454e34cb",
+  "nota": "seguridad: lectura bbseg-dat17520,bbseg-dat17521,bbseg-dat17522...",
+  "fecha": "2026-12-16T23:51:57.437Z",
   "autor": "MIGUEL",
-  "archivos": 4,
-  "reinicio": true,
+  "archivos": 13,
+  "reinicio": false,
   "pausado": false
 }
