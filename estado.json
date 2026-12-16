@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1537-7373",
-  "sha256": "4805dd07c26bad121d7db6235176388870fc75b25e31447cfa0a25f7fa70073e",
-  "nota": "Cotizador: columna Mercado por color en amarillo como las demas casillas editables (antes gris, parecia bloqueada). Solo estilo, sin reinicio.",
-  "fecha": "2026-12-16T21:37:28.348Z",
-  "autor": "alex",
-  "archivos": 1,
+  "paquete": "p-261216-1626-e0cf",
+  "sha256": "2cb5464cd3229405476cb43c22c7868a9f38ae4ad85cb4d349166036495d2486",
+  "nota": "seguridad: lectura bbseg-drot12160,bbseg-drot12161,bbseg-drot12162...",
+  "fecha": "2026-12-16T22:26:32.420Z",
+  "autor": "MIGUEL",
+  "archivos": 11,
   "reinicio": false,
   "pausado": false
 }
