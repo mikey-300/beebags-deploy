@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1638-5c0a",
-  "sha256": "c0f5fb700bb0c2372ece85b40f0089cae5a6d06c5c5d274d610719d91114c99a",
-  "nota": "seguridad: lectura bbseg-dat16360,bbseg-dat16361,bbseg-dat16362...",
-  "fecha": "2026-12-16T22:38:45.301Z",
+  "paquete": "p-261216-1643-a611",
+  "sha256": "cb8af3b8f7ad8d19a4b08fbfc3edc14e14d17493936b4d6e3245fe3ece8ae1cb",
+  "nota": "bb3 N1: reconciliarEstados usa Estado de entrega por renglon en vez de ESTADO SALIDAS del viaje",
+  "fecha": "2026-12-16T22:43:36.035Z",
   "autor": "MIGUEL",
-  "archivos": 39,
-  "reinicio": false,
+  "archivos": 1,
+  "reinicio": true,
   "pausado": false
 }
