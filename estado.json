@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261216-1535-5988",
-  "sha256": "6c5d051acf604c38b1f4492dc8d494664937012bc998d98cd5124fcb368e68aa",
-  "nota": "Cotizador: tabla independiente de precio por gramaje (debajo de la lista de rollo 1.60), se llena a mano, PNG/copiar/texto; no toca calculos ni las otras listas. Solo web, sin reinicio.",
-  "fecha": "2026-12-16T21:35:08.498Z",
+  "paquete": "p-261216-1537-7373",
+  "sha256": "4805dd07c26bad121d7db6235176388870fc75b25e31447cfa0a25f7fa70073e",
+  "nota": "Cotizador: columna Mercado por color en amarillo como las demas casillas editables (antes gris, parecia bloqueada). Solo estilo, sin reinicio.",
+  "fecha": "2026-12-16T21:37:28.348Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
