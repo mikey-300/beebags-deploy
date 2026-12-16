@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1510-ff9d",
-  "sha256": "a5bc7d4b120a38dca0d74362532336140583bff312e9bf761bd10550ee9423d6",
-  "nota": "Cotizador: en las copias editables (kilo y rollo 1.60) todos los textos son editables o se pueden quitar (titulo, encabezados, gramajes, pie). Solo web, sin reinicio. La original no cambia.",
-  "fecha": "2026-12-16T21:10:59.300Z",
-  "autor": "alex",
-  "archivos": 1,
-  "reinicio": false,
+  "paquete": "p-261216-1516-0a2b",
+  "sha256": "221111481571d53d47f077712d297b778e177ba176a4ee3cb2505a9311a7d0ce",
+  "nota": "BB-5: copias editables guardadas en servidor (modulo cotizador-copias-editables, claves cotizador.kgEd/lrEd, archivo propio) + arreglo seccion cerrada; html sobre p-261216-1510-ff9d",
+  "fecha": "2026-12-16T21:16:57.611Z",
+  "autor": "MIGUEL",
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
