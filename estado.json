@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261216-1829-6b76",
-  "sha256": "0a9e753e7c604b295b1e6ad594e3715a19775aca79e94b82d75c07067c76fb1d",
-  "nota": "RH: Cierre semanal obligatorio de incidencias + Pendientes de Auditoria + candado de nomina (bb7 ronda 4)",
-  "fecha": "2026-12-17T00:29:37.513Z",
+  "paquete": "p-261216-1829-93bc",
+  "sha256": "8aa34ea2e94c8bdbde635e93f631865d19834c582384e2ed521a24701a909ca7",
+  "nota": "seguridad: lectura bbseg-recon1828",
+  "fecha": "2026-12-17T00:29:38.082Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
