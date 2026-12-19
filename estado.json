@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261218-1913-dce4",
-  "sha256": "16f4c18503e893025f6088d676a612447f9faeebcff592befa703408b7bf6def",
-  "nota": "Globos (SOM360): globos-precios.html para telefono + foto y modelo fijos al deslizar; cifrada; solo web, sin reinicio",
-  "fecha": "2026-12-19T01:13:16.153Z",
-  "autor": "alex",
-  "archivos": 1,
+  "paquete": "p-261219-1251-ed70",
+  "sha256": "89b7a0279b84234d6fbd8812660d00ce32858af923cbe0aa56adacdbfcfdcaf6",
+  "nota": "SEKA OS: entrada con correo y contrasena (job de instalacion, solo copia archivos)",
+  "fecha": "2026-12-19T18:51:41.237Z",
+  "autor": "alex_",
+  "archivos": 4,
   "reinicio": false,
   "pausado": false
 }
