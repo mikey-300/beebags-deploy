@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261218-1812-e1cc",
-  "sha256": "3121a6f4c11caccc89ea30bc6ff44cdde0a7e46982edbd96023143569879bd89",
-  "nota": "seguridad: lectura bbseg-dent0,bbseg-dent1,bbseg-dent2...",
-  "fecha": "2026-12-19T00:12:43.671Z",
+  "paquete": "p-261218-1819-63f2",
+  "sha256": "45674dc7e0231d916e85e8f1ea0b1257c703047aa26340b5153671f8fbf3afc8",
+  "nota": "Pedidos quemados dentro de Pedidos 2D (Sara, Gaby y equipo): matar pide autorizacion de Direccion",
+  "fecha": "2026-12-19T00:19:28.597Z",
   "autor": "MIGUEL",
-  "archivos": 4,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
