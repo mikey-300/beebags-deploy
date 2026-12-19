@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261218-1903-c720",
-  "sha256": "96e49c94a8fc5867a62a4942bdc366bdfb8f42015ef35142acd115e2b77f99b6",
-  "nota": "Globos (SOM360): pagina nueva globos-precios.html, cifrada con clave; solo web, sin reinicio",
-  "fecha": "2026-12-19T01:03:55.555Z",
+  "paquete": "p-261218-1911-faf0",
+  "sha256": "b48b28f4fa69ddd047f7897cbae7b5a52f054c3d0fee632e5d5a00a12998f387",
+  "nota": "Globos (SOM360): globos-precios.html ajustada para telefono; cifrada; solo web, sin reinicio",
+  "fecha": "2026-12-19T01:11:50.937Z",
   "autor": "alex",
   "archivos": 1,
   "reinicio": false,
