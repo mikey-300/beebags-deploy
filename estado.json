@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1031-ce49",
-  "sha256": "b3e38277ba419e5d16c558e23999ca460bcef10fc0944197af58b260fcb30dcb",
-  "nota": "Almacen como aplicacion para la tablet del almacen: manifiesto e iconos",
-  "fecha": "2026-12-21T16:31:01.477Z",
+  "paquete": "p-261221-1031-c1e9",
+  "sha256": "8105d14f39e88e54b9a2c519f992a83a0db9955af5c8333c7201d551b3331361",
+  "nota": "seguridad: lectura bbseg-almapp",
+  "fecha": "2026-12-21T16:31:17.173Z",
   "autor": "MIGUEL",
-  "archivos": 4,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
