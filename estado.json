@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1507-451c",
-  "sha256": "8ddec4074ca3ba505f5c3450d29f3a90b8a6910c9b269daeacc3cf75bc65b56e",
-  "nota": "Tablet del almacen: foto obligatoria en entradas y salidas + Ver foto junto al vale",
-  "fecha": "2026-12-21T21:07:18.134Z",
+  "paquete": "p-261221-1514-a2d5",
+  "sha256": "eebe28690fe305591762ff3af42a342202354389e36f5f53a31e1407bdd56daa",
+  "nota": "RH Direccion Seguro social: lista de todas las personas con su numero de seguro social, filtros y descarga",
+  "fecha": "2026-12-21T21:14:28.242Z",
   "autor": "MIGUEL",
-  "archivos": 4,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
