@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261221-1009-3555",
-  "sha256": "3e82c1f005e6af21546a8e9f2321d2c2bcdd9c71cdf00d9eabb45a34d0a70048",
-  "nota": "Pedidos quemados mas arriba en Pedidos 2D (lo pidio Sara): arriba de Ver los numeros de",
-  "fecha": "2026-12-21T16:09:41.436Z",
+  "paquete": "p-261221-1010-4ac6",
+  "sha256": "d909a1e0064c63338b4f664978c5066ec3191b5cc5229594af2df8bcd7d6e2c8",
+  "nota": "seguridad: lectura bbseg-quemsello",
+  "fecha": "2026-12-21T16:10:09.431Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
