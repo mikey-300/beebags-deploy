@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261221-1232-8bd2",
-  "sha256": "0acfc49fb0833711283e00063d28f39e01655db4dcad0ee684a937dee3226581",
-  "nota": "Estacion del almacen: la pagina se dibuja mas chica en la tablet (ancho 800)",
-  "fecha": "2026-12-21T18:32:05.562Z",
+  "paquete": "p-261221-1233-ad13",
+  "sha256": "c5648d6dac1028b3234967c8ad95ce263bc7885d3a43cd24a1a5eb312354854e",
+  "nota": "seguridad: lectura bbseg-sellopin",
+  "fecha": "2026-12-21T18:33:53.850Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
