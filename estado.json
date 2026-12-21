@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261221-1616-2e92",
-  "sha256": "699dc050a2b033d6dc3dcefbdcfcd41d22f1d10a5c1b678b7bab143733de6689",
-  "nota": "RH: historial laboral del anio por persona (formato de las notas de Consuelo), archivo nuevo sin montar",
-  "fecha": "2026-12-21T22:16:20.917Z",
+  "paquete": "p-261221-1616-504e",
+  "sha256": "f63449057c36f69ad383d118597f982612a88473d02eaef326a03cd5f3610ebb",
+  "nota": "seguridad: lectura bbseg-rhhis",
+  "fecha": "2026-12-21T22:16:34.528Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
