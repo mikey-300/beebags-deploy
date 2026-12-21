@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261221-1233-ad13",
-  "sha256": "c5648d6dac1028b3234967c8ad95ce263bc7885d3a43cd24a1a5eb312354854e",
-  "nota": "seguridad: lectura bbseg-sellopin",
-  "fecha": "2026-12-21T18:33:53.850Z",
+  "paquete": "p-261221-1445-aba8",
+  "sha256": "8c88e9950915a468efc601dc1ac3ef5565b78e973cdd4d29e60ee8df77f0e945",
+  "nota": "Tablet del almacen: boton Recargar siempre a la vista en la estacion (por si se traba)",
+  "fecha": "2026-12-21T20:45:49.044Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
