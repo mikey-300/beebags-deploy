@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261221-1732-4ea5",
-  "sha256": "2d869c70e11fcb3c0ffcef782c49845763cd899e2de80db137c727126b388b1c",
-  "nota": "seguridad: lectura bbseg-rhpue",
-  "fecha": "2026-12-21T23:32:06.451Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261221-1740-f25a",
+  "sha256": "2ea6dd18b368442d609213bb950ec53679f32fbb872673fa83454d70a87ab705",
+  "nota": "Cotizador: lo despalomeado en «En que se va cada peso» tambien se resta del precio por pieza en pantalla (Alex 21 dic); solo web, sin reinicio",
+  "fecha": "2026-12-21T23:40:41.260Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
