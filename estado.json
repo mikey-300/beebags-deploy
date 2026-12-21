@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1215-fb80",
-  "sha256": "760e38ecff769034c70a3bd02086f50718e33a3ec0bdf47ac347993255a63c45",
-  "nota": "Estaciones con PIN: la tablet del almacen entra como miguel con su PIN, solo desde ese aparato",
-  "fecha": "2026-12-21T18:15:20.948Z",
-  "autor": "MIGUEL",
-  "archivos": 2,
-  "reinicio": true,
+  "paquete": "p-261221-1229-68a0",
+  "sha256": "3d32191dc786c062517970f0dd10579918c934e33a52e11029ff5af0df66e3d3",
+  "nota": "Globos (SOM360): el No. 16 usa la foto del No. 12; cifrada; solo web, sin reinicio",
+  "fecha": "2026-12-21T18:29:39.249Z",
+  "autor": "alex",
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
