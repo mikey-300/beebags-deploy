@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1629-34ec",
-  "sha256": "d7385da1dbbeebfdb909a1c34a8d6fc89928c0ebb1b0b45770e9f4e888d77e39",
-  "nota": "RH Direccion: Historial del anio por persona (nota informativa como las de Consuelo), solo lectura",
-  "fecha": "2026-12-21T22:29:21.880Z",
+  "paquete": "p-261221-1636-9e31",
+  "sha256": "3867bde6f56e0a024d6b02c6ab3d84358f66982a112234fdde6bf98dee2d3e6d",
+  "nota": "RH: letreros sin nombre propio, como parte del proceso (Direccion, reglas de captura, plantilla autorizada)",
+  "fecha": "2026-12-21T22:36:27.001Z",
   "autor": "MIGUEL",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 4,
+  "reinicio": false,
   "pausado": false
 }
