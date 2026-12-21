@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1625-9337",
-  "sha256": "05fae8918a80d5c1bd1e551428b13a634411046359c1c70542f2e7ad4c7eda9d",
-  "nota": "seguridad: lectura bbseg-rhmon",
-  "fecha": "2026-12-21T22:25:40.692Z",
+  "paquete": "p-261221-1629-34ec",
+  "sha256": "d7385da1dbbeebfdb909a1c34a8d6fc89928c0ebb1b0b45770e9f4e888d77e39",
+  "nota": "RH Direccion: Historial del anio por persona (nota informativa como las de Consuelo), solo lectura",
+  "fecha": "2026-12-21T22:29:21.880Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 2,
+  "reinicio": true,
   "pausado": false
 }
