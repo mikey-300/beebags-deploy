@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261221-1514-a2d5",
-  "sha256": "eebe28690fe305591762ff3af42a342202354389e36f5f53a31e1407bdd56daa",
-  "nota": "RH Direccion Seguro social: lista de todas las personas con su numero de seguro social, filtros y descarga",
-  "fecha": "2026-12-21T21:14:28.242Z",
+  "paquete": "p-261221-1514-c5a0",
+  "sha256": "d521893170f3a2f99e832dd6cb414300237f5667c85cff5cb946b6f38be895b3",
+  "nota": "seguridad: lectura bbseg-nsssello",
+  "fecha": "2026-12-21T21:14:43.645Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
