@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1636-9e31",
-  "sha256": "3867bde6f56e0a024d6b02c6ab3d84358f66982a112234fdde6bf98dee2d3e6d",
-  "nota": "RH: letreros sin nombre propio, como parte del proceso (Direccion, reglas de captura, plantilla autorizada)",
-  "fecha": "2026-12-21T22:36:27.001Z",
+  "paquete": "p-261221-1636-5b87",
+  "sha256": "0f798167e09ac162d79f6ceca4a63bed5faf89daa8dbb610f8d91098b347a25a",
+  "nota": "seguridad: lectura bbseg-rhsell",
+  "fecha": "2026-12-21T22:36:43.788Z",
   "autor": "MIGUEL",
-  "archivos": 4,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
