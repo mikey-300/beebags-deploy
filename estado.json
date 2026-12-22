@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1335-3870",
-  "sha256": "836a1ae25447f20a21a619e006f562b0073364faa0c67ba194fa29749d3fc8e1",
-  "nota": "seguridad: lectura bbseg-ptok2",
-  "fecha": "2026-12-22T19:35:17.296Z",
+  "paquete": "p-261222-1338-2e2a",
+  "sha256": "c7df534c9d2a8e90d439e48a0d8b1c08bca81bff56b90be376a3b9988dfa46e6",
+  "nota": "Cerebro: las rutas del boton del cambio pasan a /api/datos/corte/* (el portero general rechazaba /api/corte con 401 a la sesion del Cerebro; Mikey no veia la franja) (22 dic)",
+  "fecha": "2026-12-22T19:38:05.693Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 3,
+  "reinicio": true,
   "pausado": false
 }
