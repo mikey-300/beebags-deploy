@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1253-555c",
-  "sha256": "e327b3d1dc0a4ac3ec8cc82f361427d105e3748611caf8aee12bc1a603c2ba58",
-  "nota": "seguridad: lectura bbseg-falt",
-  "fecha": "2026-12-22T18:53:31.863Z",
+  "paquete": "p-261222-1257-02c5",
+  "sha256": "4b62a56914887b0bc554052e97d8689e66a3b6ce38041d2339844b3e524e0538",
+  "nota": "Cerebro: el boton del cambio dice «Airtable a Supabase» (Mikey 22 dic); solo web, sin reinicio",
+  "fecha": "2026-12-22T18:57:10.499Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 2,
   "reinicio": false,
   "pausado": false
 }
