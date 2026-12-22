@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261222-1135-5b42",
-  "sha256": "2f4736201cad7b55ec7c7ab5e2a851bec608a2c095d788235afbb3bfc2d178d9",
-  "nota": "Supabase: reiniciar la VM bb-supabase, colgada desde el reinicio del 2 dic (Mikey 22 dic) (bbseg-vmreini)",
-  "fecha": "2026-12-22T17:35:45.900Z",
+  "paquete": "p-261222-1142-20c2",
+  "sha256": "b6ba9ef9c77c2c911995df15fa49e11580c740144287835ab13655ab77cc1682",
+  "nota": "seguridad: lectura bbseg-vmver",
+  "fecha": "2026-12-22T17:42:02.044Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
