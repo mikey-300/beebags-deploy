@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261221-1752-e4dd",
-  "sha256": "f9a62faff1be411eb80058d9feba2cac63a4e8c86bc6deddd6d246cdf110e3ab",
-  "nota": "Cotizador: en Precio por pieza, precio final en USD al tipo de cambio menos 0.15 (Alex 21 dic); solo web, sin reinicio",
-  "fecha": "2026-12-21T23:52:20.396Z",
-  "autor": "alex",
+  "paquete": "p-261221-1809-c592",
+  "sha256": "3d8a24aea13f2aad53593c265daf0fbb6c0aed9b5094a8d61ea80aa237491311",
+  "nota": "seguridad: lectura bbseg-rhpuemon",
+  "fecha": "2026-12-22T00:09:53.644Z",
+  "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
