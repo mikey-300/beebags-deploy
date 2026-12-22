@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261222-1559-2602",
-  "sha256": "789f36337fb2049b1cd1de391577186e1e8dd299198ce08fa62835e4f4b8e57a",
-  "nota": "seguridad: lectura bbseg-inv7",
-  "fecha": "2026-12-22T21:59:17.240Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261222-1600-e524",
+  "sha256": "4d5ca60d47b39b08c29fab70b3cc6f4a43552ee0a996d65ba4cac3ca4c937734",
+  "nota": "cotizador costeo tela: precio de venta y entregado tambien en USD (solo web)",
+  "fecha": "2026-12-22T22:00:46.605Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
