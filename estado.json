@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1316-7f76",
-  "sha256": "f204f7aea9ebf7fc2cead15a4f559dfe10295c0bdc66c56a1c840b0c4ef9b0d9",
-  "nota": "Cerebro: la franja del cambio a Supabase local va DENTRO de la barra fija de arriba (siempre a la vista aunque se baje la pagina; Mikey: no lo veo); solo web, sin reinicio",
-  "fecha": "2026-12-22T19:16:18.090Z",
+  "paquete": "p-261222-1327-af4a",
+  "sha256": "eebacbe215a239a32c96a88a9eb6fb18277e779b52b7feabe15e4d57cbd880d6",
+  "nota": "seguridad: lectura bbseg-ptok",
+  "fecha": "2026-12-22T19:27:22.173Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
