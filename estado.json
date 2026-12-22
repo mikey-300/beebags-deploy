@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261222-1621-53f7",
-  "sha256": "b27ee3ff080fa5f3f46235a8d5e832c7317013de2069c9acc0a21cf671a8a9b5",
-  "nota": "seguridad: lectura bbseg-inv9",
-  "fecha": "2026-12-22T22:21:35.475Z",
+  "paquete": "p-261222-1623-67f2",
+  "sha256": "b85086b3b9f209157c5887fa2baddf0afff6494585759c6316a6ec11b6a37479",
+  "nota": "Espejo: aflojar 3 CHECK del Postgres (tamano_de_caja + MASTER; unidad_de_oc y unidad_de_medida sin lista) que rechazaban 141 filas en silencio; espejar y medir catalogos y pedidos (Mikey 22 dic) (bbseg-fixck)",
+  "fecha": "2026-12-22T22:23:42.241Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
