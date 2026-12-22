@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261221-1813-4f6d",
-  "sha256": "398eb9d4c4c3022744e802ec82f1fe85cde5860f9f8533570f6ea3c018cf394d",
-  "nota": "RH: catalogo de puestos con registro NOI, funciones y responsabilidades (Direccion > Puestos y NOI); el padron reconoce los puestos del catalogo",
-  "fecha": "2026-12-22T00:13:25.676Z",
+  "paquete": "p-261221-1819-d693",
+  "sha256": "7d31c7d10164d3a6ddb9fc3c0e909e60f5dd26aaa7021b2dcaeeaa33c5d70ee1",
+  "nota": "seguridad: lectura bbseg-rhpuesell",
+  "fecha": "2026-12-22T00:19:02.038Z",
   "autor": "MIGUEL",
-  "archivos": 3,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
