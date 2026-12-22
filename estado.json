@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261222-1345-a33c",
-  "sha256": "2454ea744b8385f7098af5d57e8582deb5d596f6e79fe5c90c28a0a2ef709e99",
-  "nota": "pedidos: buscador de clientes con tarjetas + tipo de tela/gramaje/color en el rollo (capturar-buscador.js cb-v1)",
-  "fecha": "2026-12-22T19:45:00.507Z",
+  "paquete": "p-261222-1347-7a74",
+  "sha256": "46545f6a75fc17cb0f0af14919a8139db09a87462336c4106077b7c01a762490",
+  "nota": "seguridad: lectura bbseg-etiqbus",
+  "fecha": "2026-12-22T19:47:16.421Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
