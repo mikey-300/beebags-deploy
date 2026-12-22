@@ -1,9 +1,9 @@
 {
-  "paquete": "p-261222-1509-8f69",
-  "sha256": "f7e5c5dc8625de941b4fb6d3f19b806e2c61dc6e1599bf9e158efbb155216e73",
-  "nota": "seguridad: lectura bbseg-hubpuede",
-  "fecha": "2026-12-22T21:09:45.999Z",
-  "autor": "MIGUEL",
+  "paquete": "p-261222-1527-7140",
+  "sha256": "7a7236e96742252d8638ca4d0bda7f70fa5c8e1ad792c4a8c5fb3ac627eb4131",
+  "nota": "cotizador: precio por kilo de tela tambien en USD (solo web)",
+  "fecha": "2026-12-22T21:27:01.990Z",
+  "autor": "alex",
   "archivos": 1,
   "reinicio": false,
   "pausado": false
