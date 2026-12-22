@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1505-aca9",
-  "sha256": "9592e4d822c5ebaa585d1c98b3490510102de8761b12f087220a481b59f68acc",
-  "nota": "seguridad: lectura bbseg-dmepvivo0,bbseg-dmepvivo1,bbseg-dmepvivo2...",
-  "fecha": "2026-12-22T21:05:12.258Z",
+  "paquete": "p-261222-1508-3af4",
+  "sha256": "69ddcdf8736f8a95fd57087668949c9237348eb06b6f75b24c001c2c083f4200",
+  "nota": "panel Miguel Esteban: la llave del sistema entra solo con hubPuede:true + contraseña (orden de Mikey 22 dic)",
+  "fecha": "2026-12-22T21:08:07.806Z",
   "autor": "MIGUEL",
-  "archivos": 6,
-  "reinicio": false,
+  "archivos": 1,
+  "reinicio": true,
   "pausado": false
 }
