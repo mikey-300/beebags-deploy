@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1241-3bb6",
-  "sha256": "d5bf4b379033a1c28d571d78aa475b8e014013d3c3c89b1d354e7088418f2064",
-  "nota": "seguridad: lectura bbseg-sha",
-  "fecha": "2026-12-22T18:41:03.218Z",
+  "paquete": "p-261222-1245-e868",
+  "sha256": "688d7e89ca9615f01e28c58fb22b0e72f163bd5d5e47f8c64f8ea043d791cda7",
+  "nota": "Cerebro: franja y boton del cambio Airtable -> servidor (31 dic) arriba del cerebro; solo Alex y Mikey; solo lee y se niega mientras falte algo (Mikey 22 dic)",
+  "fecha": "2026-12-22T18:45:33.574Z",
   "autor": "MIGUEL",
-  "archivos": 1,
-  "reinicio": false,
+  "archivos": 4,
+  "reinicio": true,
   "pausado": false
 }
