@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1250-47f2",
-  "sha256": "df57fb1544a376fcc485615d691a203c8e5bb52a7f1453d87f2290c0d2d1d774",
-  "nota": "Cerebro: el boton del cambio va en cerebro2.html (el que se sirve como /cerebro.html); cerebro.html regresa a como estaba; solo web, sin reinicio (Mikey 22 dic)",
-  "fecha": "2026-12-22T18:50:11.214Z",
+  "paquete": "p-261222-1253-555c",
+  "sha256": "e327b3d1dc0a4ac3ec8cc82f361427d105e3748611caf8aee12bc1a603c2ba58",
+  "nota": "seguridad: lectura bbseg-falt",
+  "fecha": "2026-12-22T18:53:31.863Z",
   "autor": "MIGUEL",
-  "archivos": 2,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
