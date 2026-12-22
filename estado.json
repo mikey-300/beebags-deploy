@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-1327-af4a",
-  "sha256": "eebacbe215a239a32c96a88a9eb6fb18277e779b52b7feabe15e4d57cbd880d6",
-  "nota": "seguridad: lectura bbseg-ptok",
-  "fecha": "2026-12-22T19:27:22.173Z",
+  "paquete": "p-261222-1331-2f2d",
+  "sha256": "1634bd15c9c7665aae45765c25767ab75f23ae2d8498e3c1792f3f98089cc544",
+  "nota": "Cerebro: el boton del cambio a Supabase local acepta la sesion del Cerebro (x-persona-token de Direccion); a Mikey le contestaba 401 y no veia la franja (22 dic)",
+  "fecha": "2026-12-22T19:31:52.321Z",
   "autor": "MIGUEL",
   "archivos": 1,
-  "reinicio": false,
+  "reinicio": true,
   "pausado": false
 }
