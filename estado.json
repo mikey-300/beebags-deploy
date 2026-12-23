@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261222-2009-b1bf",
-  "sha256": "3979ab2df17e6b34d3ddd3f2766436116eb30064fceee0f31b6a004d299a26ec",
-  "nota": "accion (bbseg-export)",
-  "fecha": "2026-12-23T02:09:36.922Z",
+  "paquete": "p-261222-2013-9037",
+  "sha256": "9683ffa34b059e76ab44a6be31ec68e38a78c2ff3f564a64a646ace7f1e85652",
+  "nota": "seguridad: lectura bbseg-muestra",
+  "fecha": "2026-12-23T02:13:21.325Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
