@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261222-2005-cbfc",
-  "sha256": "28cd31e650c78f894da45f6977b0f3cb78636e349a26d1b00193d6f4d4aa701a",
-  "nota": "seguridad: lectura bbseg-desqcomp0,bbseg-desqcomp1,bbseg-desqcomp2...",
-  "fecha": "2026-12-23T02:05:39.558Z",
+  "paquete": "p-261222-2009-b1bf",
+  "sha256": "3979ab2df17e6b34d3ddd3f2766436116eb30064fceee0f31b6a004d299a26ec",
+  "nota": "accion (bbseg-export)",
+  "fecha": "2026-12-23T02:09:36.922Z",
   "autor": "MIGUEL",
-  "archivos": 32,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
