@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261223-2022-b8bc",
-  "sha256": "926e03aef869aa06bf30f8b6d14cbbd7b519d44a9e7e742ce9b4b821ef4062b0",
-  "nota": "corte: registrador pasivo de llamadas a Airtable (solo anota, ensayo del 31 dic)",
-  "fecha": "2026-12-24T02:22:07.605Z",
+  "paquete": "p-261223-2025-035d",
+  "sha256": "526ec5ab1811d88d96cf1802e3dbd5b39d402df5998aef82e0a66ff4b786c651",
+  "nota": "seguridad: lectura bbseg-revreg2",
+  "fecha": "2026-12-24T02:25:39.978Z",
   "autor": "MIGUEL",
-  "archivos": 2,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
