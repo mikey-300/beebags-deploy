@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261224-1514-5ba7",
-  "sha256": "eb6537f1b024e3dcfdd5513d267884071095b765f8d116a03cccda698cffbb16",
-  "nota": "seguridad: lectura bbseg-simver9",
-  "fecha": "2026-12-24T21:14:37.672Z",
+  "paquete": "p-261224-1515-5a6f",
+  "sha256": "ca2c658d91c39484f834b2950b351c24c6111f0bf304a6621e7361c44bcd5083",
+  "nota": "seguridad: lectura bbseg-fuera9",
+  "fecha": "2026-12-24T21:15:25.065Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
