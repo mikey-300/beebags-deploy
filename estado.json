@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261224-2140-f5aa",
-  "sha256": "dd3586a533fb2f4d6210183aa6ed4923bfe2a59c51854cef829f1a385621fa14",
+  "paquete": "p-261224-2145-aab4",
+  "sha256": "947b670b9a0855e529af96c95ff173796550b74609ed9284b09546ab6f32cf99",
   "nota": "corte: pieza del cambio a Supabase local (APAGADA hasta que Mikey pique) + botón con avance y regreso",
-  "fecha": "2026-12-25T03:40:41.726Z",
+  "fecha": "2026-12-25T03:45:40.072Z",
   "autor": "MIGUEL",
-  "archivos": 6,
+  "archivos": 5,
   "reinicio": true,
   "pausado": false
 }
