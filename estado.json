@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261224-2148-ad27",
-  "sha256": "e5a3eb43d0cbfc33f290f8a38ebf4f5577c37f64eb94a33d177091694f5f1eb8",
-  "nota": "corte: reconciliar.js + modo cliente (no hace nada sin hecho.json) (bbseg-reconc)",
-  "fecha": "2026-12-25T03:48:59.132Z",
+  "paquete": "p-261224-2151-3704",
+  "sha256": "e03e35194e927f2b5a722427c60bbad47bffbb69e2d3b840d483b345feb79063",
+  "nota": "seguridad: lectura bbseg-salud1",
+  "fecha": "2026-12-25T03:51:31.655Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
