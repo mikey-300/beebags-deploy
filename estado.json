@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261224-2145-aab4",
-  "sha256": "947b670b9a0855e529af96c95ff173796550b74609ed9284b09546ab6f32cf99",
-  "nota": "corte: pieza del cambio a Supabase local (APAGADA hasta que Mikey pique) + botón con avance y regreso",
-  "fecha": "2026-12-25T03:45:40.072Z",
+  "paquete": "p-261224-2148-ad27",
+  "sha256": "e5a3eb43d0cbfc33f290f8a38ebf4f5577c37f64eb94a33d177091694f5f1eb8",
+  "nota": "corte: reconciliar.js + modo cliente (no hace nada sin hecho.json) (bbseg-reconc)",
+  "fecha": "2026-12-25T03:48:59.132Z",
   "autor": "MIGUEL",
-  "archivos": 5,
-  "reinicio": true,
+  "archivos": 1,
+  "reinicio": false,
   "pausado": false
 }
