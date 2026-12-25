@@ -1,8 +1,8 @@
 {
-  "paquete": "p-261225-0835-0c2c",
-  "sha256": "924c571c09ee9e884c97dbf53e215104e1d7335966fb3abbce5638b030fffc5f",
-  "nota": "corte: cseco (bbseg-cseco)",
-  "fecha": "2026-12-25T14:35:45.706Z",
+  "paquete": "p-261225-0843-0547",
+  "sha256": "4c3e2e53e6ffb303101ee790481542cb6c239c6dccd9b0e9330f816efaa44bf2",
+  "nota": "seguridad: lectura bbseg-csecover",
+  "fecha": "2026-12-25T14:43:18.934Z",
   "autor": "MIGUEL",
   "archivos": 1,
   "reinicio": false,
