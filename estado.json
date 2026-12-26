@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261226-1314-aa6b",
-  "sha256": "d5583c3be97ebe404ebe23484a41d7ae29d7baafb8c9b38ba16b40501daa49a7",
-  "nota": "SEKA OS: feedback de Alex 26 dic",
-  "fecha": "2026-12-26T19:14:00.466Z",
+  "paquete": "p-261226-1319-c12f",
+  "sha256": "5efe7ffc3441229dcc599902be33854ab3724baa1f5b8c7b6cc422bf701b6ca2",
+  "nota": "SEKA OS: camaras de papel al entrar",
+  "fecha": "2026-12-26T19:19:55.317Z",
   "autor": "MIGUEL",
-  "archivos": 5,
+  "archivos": 4,
   "reinicio": false,
   "pausado": false
 }
