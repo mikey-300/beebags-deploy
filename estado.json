@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261227-1530-bd4a",
-  "sha256": "abd250ff3d308e2d876375f6fb384cbf2c9cf3c6860fc98468f2b70de6f2f99c",
-  "nota": "seguridad: lectura bbseg-sekasha27",
-  "fecha": "2026-12-27T21:30:23.693Z",
+  "paquete": "p-261227-1532-f6cd",
+  "sha256": "26dfa44f36fc480c54d680e2addd001bd87f6a1e135c34f516156f90872ea584",
+  "nota": "SEKA OS: feedback de Alex 27 dic (compras, catalogos, BOM, merma, maquina y turno)",
+  "fecha": "2026-12-27T21:32:06.784Z",
   "autor": "MIGUEL",
-  "archivos": 1,
+  "archivos": 9,
   "reinicio": false,
   "pausado": false
 }
