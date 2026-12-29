@@ -1,10 +1,10 @@
 {
-  "paquete": "p-261229-1108-65aa",
-  "sha256": "e09cb433e824ca30c20d37978cc9480e458a4b11281f9dc86cb3efe9efd4e2c3",
-  "nota": "SEKA OS: Alex 29 dic (BOM metros y kg, reporte de merma, flexo sin corte, trazabilidad por pedido)",
-  "fecha": "2026-12-29T17:08:04.061Z",
+  "paquete": "p-261229-1109-54d4",
+  "sha256": "30575ad44ad84bc1223dee82f74f72cf16c9aeb6d8e81a1cb98ad8c040791e84",
+  "nota": "seguridad: lectura bbseg-sekavivo29",
+  "fecha": "2026-12-29T17:09:29.328Z",
   "autor": "MIGUEL",
-  "archivos": 6,
+  "archivos": 1,
   "reinicio": false,
   "pausado": false
 }
